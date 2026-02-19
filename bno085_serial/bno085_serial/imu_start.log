@@ -1,0 +1,928 @@
+[INFO] [1770564883.984091122] [bno085_serial_imu]: Reading IMUQ/IMUA from /dev/ttyTHUNDER @ 115200
+[ERROR] [1770564883.997999836] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.002827749] [bno085_serial_imu]: IMUQ RAW w=0.070496 x=-0.032043 y=-0.990540 z=0.113525 | CORR w=0.677760 x=-0.130122 y=-0.030426 z=-0.723075
+[ERROR] [1770564884.005791061] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.030632479] [bno085_serial_imu]: IMUQ RAW w=0.068970 x=-0.030579 y=-0.991394 z=0.107239 | CORR w=0.679399 x=-0.124599 y=-0.027060 z=-0.722644
+[ERROR] [1770564884.039888799] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.069741702] [bno085_serial_imu]: IMUQ RAW w=0.064148 x=-0.029785 y=-0.992310 z=0.101685 | CORR w=0.680608 x=-0.117262 y=-0.026543 z=-0.722730
+[ERROR] [1770564884.080404802] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.110517260] [bno085_serial_imu]: IMUQ RAW w=0.059509 x=-0.028687 y=-0.993042 z=0.097778 | CORR w=0.681902 x=-0.111219 y=-0.027060 z=-0.722472
+[ERROR] [1770564884.120147631] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.150329628] [bno085_serial_imu]: IMUQ RAW w=0.059753 x=-0.027710 y=-0.992981 z=0.098450 | CORR w=0.682550 x=-0.111866 y=-0.027363 z=-0.721738
+[ERROR] [1770564884.162382510] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.191644390] [bno085_serial_imu]: IMUQ RAW w=0.063477 x=-0.026245 y=-0.992554 z=0.100464 | CORR w=0.683284 x=-0.115924 y=-0.026154 z=-0.720400
+[ERROR] [1770564884.199564078] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.229428475] [bno085_serial_imu]: IMUQ RAW w=0.066284 x=-0.024841 y=-0.992126 z=0.103149 | CORR w=0.683974 x=-0.119807 y=-0.026067 z=-0.719104
+[ERROR] [1770564884.240288833] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.269455819] [bno085_serial_imu]: IMUQ RAW w=0.065247 x=-0.025085 y=-0.991821 z=0.106567 | CORR w=0.683586 x=-0.121491 y=-0.029218 z=-0.719061
+[ERROR] [1770564884.280488251] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.310879994] [bno085_serial_imu]: IMUQ RAW w=0.064636 x=-0.026672 y=-0.991638 z=0.108215 | CORR w=0.682334 x=-0.122224 y=-0.030815 z=-0.720054
+[ERROR] [1770564884.319943835] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.352475529] [bno085_serial_imu]: IMUQ RAW w=0.065979 x=-0.027161 y=-0.991577 z=0.108398 | CORR w=0.681945 x=-0.123303 y=-0.029995 z=-0.720357
+[ERROR] [1770564884.361969401] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.392237314] [bno085_serial_imu]: IMUQ RAW w=0.066650 x=-0.028442 y=-0.991760 z=0.105835 | CORR w=0.681169 x=-0.121965 y=-0.027708 z=-0.721392
+[ERROR] [1770564884.399804624] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.429021781] [bno085_serial_imu]: IMUQ RAW w=0.064697 x=-0.029968 y=-0.992249 z=0.101807 | CORR w=0.680435 x=-0.117736 y=-0.026241 z=-0.722817
+[ERROR] [1770564884.440593139] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.469679362] [bno085_serial_imu]: IMUQ RAW w=0.062317 x=-0.028625 y=-0.992676 z=0.099243 | CORR w=0.681687 x=-0.114240 y=-0.026111 z=-0.722169
+[ERROR] [1770564884.480325831] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.509412689] [bno085_serial_imu]: IMUQ RAW w=0.062561 x=-0.026978 y=-0.992737 z=0.099304 | CORR w=0.682895 x=-0.114456 y=-0.025981 z=-0.721047
+[ERROR] [1770564884.520678946] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.553187174] [bno085_serial_imu]: IMUQ RAW w=0.062256 x=-0.024719 y=-0.992615 z=0.101196 | CORR w=0.684406 x=-0.115578 y=-0.027535 z=-0.719364
+[ERROR] [1770564884.559597393] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.589575605] [bno085_serial_imu]: IMUQ RAW w=0.061096 x=-0.021423 y=-0.992432 z=0.104126 | CORR w=0.686607 x=-0.116830 y=-0.030427 z=-0.716904
+[ERROR] [1770564884.600793353] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.630589966] [bno085_serial_imu]: IMUQ RAW w=0.060242 x=-0.016846 y=-0.992432 z=0.105896 | CORR w=0.689843 x=-0.117477 y=-0.032282 z=-0.713667
+[ERROR] [1770564884.640185076] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.670311584] [bno085_serial_imu]: IMUQ RAW w=0.061768 x=-0.014404 y=-0.992249 z=0.106628 | CORR w=0.691441 x=-0.119074 y=-0.031721 z=-0.711811
+[ERROR] [1770564884.680261784] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.710323301] [bno085_serial_imu]: IMUQ RAW w=0.066711 x=-0.015320 y=-0.992004 z=0.106079 | CORR w=0.690620 x=-0.122181 y=-0.027837 z=-0.712286
+[ERROR] [1770564884.720552980] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.750709217] [bno085_serial_imu]: IMUQ RAW w=0.069458 x=-0.016052 y=-0.991821 z=0.105896 | CORR w=0.689973 x=-0.123994 y=-0.025766 z=-0.712674
+[ERROR] [1770564884.760286530] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.790236717] [bno085_serial_imu]: IMUQ RAW w=0.063965 x=-0.016479 y=-0.992249 z=0.105225 | CORR w=0.689974 x=-0.119635 y=-0.029175 z=-0.713278
+[ERROR] [1770564884.802101457] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.832978144] [bno085_serial_imu]: IMUQ RAW w=0.051697 x=-0.018433 y=-0.993164 z=0.103149 | CORR w=0.689239 x=-0.109493 y=-0.036382 z=-0.715307
+[ERROR] [1770564884.838181761] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.873437780] [bno085_serial_imu]: IMUQ RAW w=0.035767 x=-0.022705 y=-0.994019 z=0.100769 | CORR w=0.686823 x=-0.096546 y=-0.045963 z=-0.718932
+[ERROR] [1770564884.881941905] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.910358659] [bno085_serial_imu]: IMUQ RAW w=0.022156 x=-0.026184 y=-0.994751 z=0.096130 | CORR w=0.684880 x=-0.083641 y=-0.052308 z=-0.721910
+[ERROR] [1770564884.920757447] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.952710496] [bno085_serial_imu]: IMUQ RAW w=0.018066 x=-0.025940 y=-0.995605 z=0.088257 | CORR w=0.685657 x=-0.075182 y=-0.049633 z=-0.722341
+[ERROR] [1770564884.959685743] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564884.989632533] [bno085_serial_imu]: IMUQ RAW w=0.021851 x=-0.023315 y=-0.996643 z=0.075562 | CORR w=0.688247 x=-0.068881 y=-0.037979 z=-0.721219
+[ERROR] [1770564885.004665418] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.032814737] [bno085_serial_imu]: IMUQ RAW w=0.022827 x=-0.020752 y=-0.997681 z=0.060547 | CORR w=0.690793 x=-0.058954 y=-0.026672 z=-0.720141
+[ERROR] [1770564885.040692497] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.069985046] [bno085_serial_imu]: IMUQ RAW w=0.021851 x=-0.019531 y=-0.998413 z=0.047485 | CORR w=0.692174 x=-0.049028 y=-0.018126 z=-0.719795
+[ERROR] [1770564885.080866812] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.112216729] [bno085_serial_imu]: IMUQ RAW w=0.019104 x=-0.021606 y=-0.998779 z=0.039490 | CORR w=0.690966 x=-0.041432 y=-0.014415 z=-0.721521
+[ERROR] [1770564885.119696024] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.149384667] [bno085_serial_imu]: IMUQ RAW w=0.019409 x=-0.027283 y=-0.998962 z=0.031738 | CORR w=0.687081 x=-0.036166 y=-0.008718 z=-0.725665
+[ERROR] [1770564885.160320032] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.192600385] [bno085_serial_imu]: IMUQ RAW w=0.022522 x=-0.033630 y=-0.998840 z=0.025024 | CORR w=0.682507 x=-0.033620 y=-0.001769 z=-0.730067
+[ERROR] [1770564885.199577037] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.229810006] [bno085_serial_imu]: IMUQ RAW w=0.023682 x=-0.037720 y=-0.998779 z=0.022095 | CORR w=0.679571 x=-0.032369 y=0.001122 z=-0.732915
+[ERROR] [1770564885.240620520] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.270650322] [bno085_serial_imu]: IMUQ RAW w=0.026855 x=-0.041504 y=-0.998535 z=0.023193 | CORR w=0.676723 x=-0.035389 y=0.002589 z=-0.735419
+[ERROR] [1770564885.280110280] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.310315135] [bno085_serial_imu]: IMUQ RAW w=0.030884 x=-0.045654 y=-0.997986 z=0.031677 | CORR w=0.673400 x=-0.044237 y=-0.000561 z=-0.737965
+[ERROR] [1770564885.319963271] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.350673637] [bno085_serial_imu]: IMUQ RAW w=0.034241 x=-0.050354 y=-0.997070 z=0.045959 | CORR w=0.669429 x=-0.056710 y=-0.008286 z=-0.740641
+[ERROR] [1770564885.360148941] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.392633644] [bno085_serial_imu]: IMUQ RAW w=0.039429 x=-0.056091 y=-0.995605 z=0.064148 | CORR w=0.664337 x=-0.073240 y=-0.017479 z=-0.743661
+[ERROR] [1770564885.403423324] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.431497792] [bno085_serial_imu]: IMUQ RAW w=0.045288 x=-0.059387 y=-0.993652 z=0.083862 | CORR w=0.660625 x=-0.091323 y=-0.027276 z=-0.744611
+[ERROR] [1770564885.439782918] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.470011203] [bno085_serial_imu]: IMUQ RAW w=0.046448 x=-0.058960 y=-0.992249 z=0.099060 | CORR w=0.659935 x=-0.102890 y=-0.037202 z=-0.743317
+[ERROR] [1770564885.482084612] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.510859157] [bno085_serial_imu]: IMUQ RAW w=0.044983 x=-0.058105 y=-0.991516 z=0.107239 | CORR w=0.660021 x=-0.107637 y=-0.044022 z=-0.742194
+[ERROR] [1770564885.520195746] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.550370594] [bno085_serial_imu]: IMUQ RAW w=0.044678 x=-0.056091 y=-0.991394 z=0.109802 | CORR w=0.661359 x=-0.109234 y=-0.046050 z=-0.740684
+[ERROR] [1770564885.561386432] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.590539738] [bno085_serial_imu]: IMUQ RAW w=0.047302 x=-0.054932 y=-0.991760 z=0.105408 | CORR w=0.662437 x=-0.107982 y=-0.041087 z=-0.740123
+[ERROR] [1770564885.600816748] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.629945270] [bno085_serial_imu]: IMUQ RAW w=0.047424 x=-0.053589 y=-0.992371 z=0.100403 | CORR w=0.663819 x=-0.104529 y=-0.037462 z=-0.739605
+[ERROR] [1770564885.640657286] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.671004781] [bno085_serial_imu]: IMUQ RAW w=0.047974 x=-0.053040 y=-0.992371 z=0.100525 | CORR w=0.664207 x=-0.105005 y=-0.037159 z=-0.739217
+[ERROR] [1770564885.680120256] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.709546343] [bno085_serial_imu]: IMUQ RAW w=0.049866 x=-0.052185 y=-0.992126 z=0.102417 | CORR w=0.664639 x=-0.107680 y=-0.037159 z=-0.738439
+[ERROR] [1770564885.722421925] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.749092955] [bno085_serial_imu]: IMUQ RAW w=0.050232 x=-0.051392 y=-0.992004 z=0.104065 | CORR w=0.665113 x=-0.109104 y=-0.038066 z=-0.737792
+[ERROR] [1770564885.758784502] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.788900521] [bno085_serial_imu]: IMUQ RAW w=0.049255 x=-0.051880 y=-0.991943 z=0.104675 | CORR w=0.664725 x=-0.108845 y=-0.039188 z=-0.738094
+[ERROR] [1770564885.798752582] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.828901011] [bno085_serial_imu]: IMUQ RAW w=0.047546 x=-0.052612 y=-0.991821 z=0.106323 | CORR w=0.664121 x=-0.108802 y=-0.041562 z=-0.738526
+[ERROR] [1770564885.839688203] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.869046890] [bno085_serial_imu]: IMUQ RAW w=0.046570 x=-0.053101 y=-0.991760 z=0.107056 | CORR w=0.663732 x=-0.108630 y=-0.042770 z=-0.738828
+[ERROR] [1770564885.878681128] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.908840867] [bno085_serial_imu]: IMUQ RAW w=0.046326 x=-0.054077 y=-0.991760 z=0.106323 | CORR w=0.663042 x=-0.107939 y=-0.042424 z=-0.739518
+[ERROR] [1770564885.920916211] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.948889841] [bno085_serial_imu]: IMUQ RAW w=0.045776 x=-0.055176 y=-0.991821 z=0.105530 | CORR w=0.662308 x=-0.106989 y=-0.042252 z=-0.740339
+[ERROR] [1770564885.959693450] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564885.992441554] [bno085_serial_imu]: IMUQ RAW w=0.045410 x=-0.056030 y=-0.991760 z=0.105957 | CORR w=0.661661 x=-0.107033 y=-0.042813 z=-0.740899
+[ERROR] [1770564886.003276823] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.031911336] [bno085_serial_imu]: IMUQ RAW w=0.044250 x=-0.056519 y=-0.991638 z=0.107300 | CORR w=0.661229 x=-0.107162 y=-0.044583 z=-0.741159
+[ERROR] [1770564886.040522472] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.071142819] [bno085_serial_imu]: IMUQ RAW w=0.042542 x=-0.056824 y=-0.991577 z=0.108521 | CORR w=0.660970 x=-0.106818 y=-0.046654 z=-0.741331
+[ERROR] [1770564886.080767386] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.109878206] [bno085_serial_imu]: IMUQ RAW w=0.041870 x=-0.056824 y=-0.991577 z=0.108398 | CORR w=0.660970 x=-0.106256 y=-0.047042 z=-0.741331
+[ERROR] [1770564886.123719706] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.153087693] [bno085_serial_imu]: IMUQ RAW w=0.042358 x=-0.056519 y=-0.991638 z=0.107849 | CORR w=0.661229 x=-0.106212 y=-0.046309 z=-0.741159
+[ERROR] [1770564886.160542856] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.189704987] [bno085_serial_imu]: IMUQ RAW w=0.043213 x=-0.056763 y=-0.991699 z=0.107178 | CORR w=0.661100 x=-0.106342 y=-0.045230 z=-0.741375
+[ERROR] [1770564886.201120511] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.233496802] [bno085_serial_imu]: IMUQ RAW w=0.044067 x=-0.056213 y=-0.991760 z=0.106567 | CORR w=0.661532 x=-0.106514 y=-0.044194 z=-0.741029
+[ERROR] [1770564886.239550181] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.270618240] [bno085_serial_imu]: IMUQ RAW w=0.045410 x=-0.054626 y=-0.991638 z=0.107544 | CORR w=0.662568 x=-0.108155 y=-0.043935 z=-0.739820
+[ERROR] [1770564886.282310663] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.311614935] [bno085_serial_imu]: IMUQ RAW w=0.044189 x=-0.054810 y=-0.991760 z=0.107239 | CORR w=0.662524 x=-0.107076 y=-0.044583 z=-0.740037
+[ERROR] [1770564886.321205809] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.353453702] [bno085_serial_imu]: IMUQ RAW w=0.043152 x=-0.055237 y=-0.991882 z=0.105835 | CORR w=0.662308 x=-0.105350 y=-0.044324 z=-0.740425
+[ERROR] [1770564886.360604010] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.392792518] [bno085_serial_imu]: IMUQ RAW w=0.042969 x=-0.055176 y=-0.992065 z=0.104553 | CORR w=0.662481 x=-0.104314 y=-0.043546 z=-0.740511
+[ERROR] [1770564886.401016861] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.430970045] [bno085_serial_imu]: IMUQ RAW w=0.043091 x=-0.054688 y=-0.992126 z=0.104248 | CORR w=0.662869 x=-0.104184 y=-0.043245 z=-0.740209
+[ERROR] [1770564886.445391394] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.473696825] [bno085_serial_imu]: IMUQ RAW w=0.043518 x=-0.052368 y=-0.992126 z=0.105164 | CORR w=0.664509 x=-0.105134 y=-0.043590 z=-0.738569
+[ERROR] [1770564886.480548388] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.509724584] [bno085_serial_imu]: IMUQ RAW w=0.044067 x=-0.047363 y=-0.992310 z=0.105774 | CORR w=0.668178 x=-0.105954 y=-0.043633 z=-0.735160
+[ERROR] [1770564886.521607177] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.550687057] [bno085_serial_imu]: IMUQ RAW w=0.042603 x=-0.041077 y=-0.992493 z=0.106873 | CORR w=0.672753 x=-0.105695 y=-0.045446 z=-0.730844
+[ERROR] [1770564886.563427944] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.592736820] [bno085_serial_imu]: IMUQ RAW w=0.037842 x=-0.039001 y=-0.992676 z=0.108032 | CORR w=0.674350 x=-0.103148 y=-0.049632 z=-0.729506
+[ERROR] [1770564886.601393871] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.631666527] [bno085_serial_imu]: IMUQ RAW w=0.033630 x=-0.042053 y=-0.992676 z=0.107971 | CORR w=0.672192 x=-0.100127 y=-0.052567 z=-0.731664
+[ERROR] [1770564886.640160880] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.671196012] [bno085_serial_imu]: IMUQ RAW w=0.034607 x=-0.047607 y=-0.992676 z=0.105713 | CORR w=0.668265 x=-0.099221 y=-0.050280 z=-0.735591
+[ERROR] [1770564886.681527076] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.714382695] [bno085_serial_imu]: IMUQ RAW w=0.038025 x=-0.051697 y=-0.992615 z=0.103149 | CORR w=0.665329 x=-0.099825 y=-0.046050 z=-0.738440
+[ERROR] [1770564886.721340123] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.754304002] [bno085_serial_imu]: IMUQ RAW w=0.038635 x=-0.055054 y=-0.992676 z=0.100586 | CORR w=0.662999 x=-0.098444 y=-0.043806 z=-0.740857
+[ERROR] [1770564886.760600634] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.794579465] [bno085_serial_imu]: IMUQ RAW w=0.035095 x=-0.057678 y=-0.992920 z=0.097534 | CORR w=0.661316 x=-0.093783 y=-0.044151 z=-0.742885
+[ERROR] [1770564886.799062587] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.832102970] [bno085_serial_imu]: IMUQ RAW w=0.031555 x=-0.059814 y=-0.992981 z=0.097046 | CORR w=0.659849 x=-0.090935 y=-0.046309 z=-0.744438
+[ERROR] [1770564886.840384698] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.874649792] [bno085_serial_imu]: IMUQ RAW w=0.031555 x=-0.061707 y=-0.992676 z=0.098877 | CORR w=0.658294 x=-0.092229 y=-0.047604 z=-0.745561
+[ERROR] [1770564886.879383033] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.917390842] [bno085_serial_imu]: IMUQ RAW w=0.033569 x=-0.062195 y=-0.992432 z=0.100342 | CORR w=0.657777 x=-0.094689 y=-0.047216 z=-0.745734
+[ERROR] [1770564886.920114868] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.954305825] [bno085_serial_imu]: IMUQ RAW w=0.036011 x=-0.060852 y=-0.992371 z=0.100952 | CORR w=0.658683 x=-0.096847 y=-0.045920 z=-0.744741
+[ERROR] [1770564886.961942043] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564886.994577885] [bno085_serial_imu]: IMUQ RAW w=0.038635 x=-0.057922 y=-0.992432 z=0.100891 | CORR w=0.660798 x=-0.098660 y=-0.044022 z=-0.742712
+[ERROR] [1770564887.000349266] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.033758210] [bno085_serial_imu]: IMUQ RAW w=0.040955 x=-0.054382 y=-0.992676 z=0.100098 | CORR w=0.663474 x=-0.099740 y=-0.041820 z=-0.740382
+[ERROR] [1770564887.040754499] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.074622394] [bno085_serial_imu]: IMUQ RAW w=0.040405 x=-0.052185 y=-0.992859 z=0.099182 | CORR w=0.665157 x=-0.098703 y=-0.041562 z=-0.738958
+[ERROR] [1770564887.080548851] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.111924706] [bno085_serial_imu]: IMUQ RAW w=0.037659 x=-0.052795 y=-0.992859 z=0.099976 | CORR w=0.664726 x=-0.097323 y=-0.044065 z=-0.739389
+[ERROR] [1770564887.121437405] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.150526938] [bno085_serial_imu]: IMUQ RAW w=0.036194 x=-0.054932 y=-0.992432 z=0.103455 | CORR w=0.662913 x=-0.098747 y=-0.047561 z=-0.740598
+[ERROR] [1770564887.161478661] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.193313462] [bno085_serial_imu]: IMUQ RAW w=0.035828 x=-0.056580 y=-0.992065 z=0.106323 | CORR w=0.661488 x=-0.100516 y=-0.049847 z=-0.741504
+[ERROR] [1770564887.201209981] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.231276920] [bno085_serial_imu]: IMUQ RAW w=0.034912 x=-0.057739 y=-0.992004 z=0.106812 | CORR w=0.660625 x=-0.100214 y=-0.050841 z=-0.742280
+[ERROR] [1770564887.243015255] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.274479483] [bno085_serial_imu]: IMUQ RAW w=0.035034 x=-0.058655 y=-0.992188 z=0.104614 | CORR w=0.660108 x=-0.098746 y=-0.049200 z=-0.743058
+[ERROR] [1770564887.283138959] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.314422465] [bno085_serial_imu]: IMUQ RAW w=0.036438 x=-0.058777 y=-0.992310 z=0.102478 | CORR w=0.660108 x=-0.098228 y=-0.046697 z=-0.743231
+[ERROR] [1770564887.320699940] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.350765429] [bno085_serial_imu]: IMUQ RAW w=0.037720 x=-0.058228 y=-0.992310 z=0.102417 | CORR w=0.660496 x=-0.099092 y=-0.045748 z=-0.742843
+[ERROR] [1770564887.361603752] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.391499594] [bno085_serial_imu]: IMUQ RAW w=0.037659 x=-0.057800 y=-0.992249 z=0.103333 | CORR w=0.660755 x=-0.099696 y=-0.046439 z=-0.742497
+[ERROR] [1770564887.401443795] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.436484099] [bno085_serial_imu]: IMUQ RAW w=0.037598 x=-0.057617 y=-0.992188 z=0.104309 | CORR w=0.660841 x=-0.100343 y=-0.047172 z=-0.742324
+[ERROR] [1770564887.440421176] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.472348035] [bno085_serial_imu]: IMUQ RAW w=0.037537 x=-0.057373 y=-0.992065 z=0.105530 | CORR w=0.660927 x=-0.101164 y=-0.048078 z=-0.742065
+[ERROR] [1770564887.484396413] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.513698994] [bno085_serial_imu]: IMUQ RAW w=0.036316 x=-0.057312 y=-0.992004 z=0.106506 | CORR w=0.660927 x=-0.100990 y=-0.049632 z=-0.741978
+[ERROR] [1770564887.520509444] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.554472230] [bno085_serial_imu]: IMUQ RAW w=0.034912 x=-0.057068 y=-0.992065 z=0.106323 | CORR w=0.661143 x=-0.099868 y=-0.050495 z=-0.741849
+[ERROR] [1770564887.562727105] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.591168091] [bno085_serial_imu]: IMUQ RAW w=0.034729 x=-0.056763 y=-0.992188 z=0.105652 | CORR w=0.661445 x=-0.099264 y=-0.050150 z=-0.741720
+[ERROR] [1770564887.601475442] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.631339453] [bno085_serial_imu]: IMUQ RAW w=0.035156 x=-0.056641 y=-0.992188 z=0.105347 | CORR w=0.661532 x=-0.099351 y=-0.049633 z=-0.741634
+[ERROR] [1770564887.641607181] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.671741472] [bno085_serial_imu]: IMUQ RAW w=0.035706 x=-0.056702 y=-0.992188 z=0.105469 | CORR w=0.661488 x=-0.099826 y=-0.049330 z=-0.741677
+[ERROR] [1770564887.682373254] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.711438199] [bno085_serial_imu]: IMUQ RAW w=0.036743 x=-0.057068 y=-0.992126 z=0.105347 | CORR w=0.661186 x=-0.100473 y=-0.048510 z=-0.741892
+[ERROR] [1770564887.720881273] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.752692315] [bno085_serial_imu]: IMUQ RAW w=0.037720 x=-0.057434 y=-0.992126 z=0.104858 | CORR w=0.660927 x=-0.100818 y=-0.047474 z=-0.742151
+[ERROR] [1770564887.760980977] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.791155848] [bno085_serial_imu]: IMUQ RAW w=0.039124 x=-0.057983 y=-0.992126 z=0.104126 | CORR w=0.660539 x=-0.101293 y=-0.045963 z=-0.742539
+[ERROR] [1770564887.801863166] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.832011505] [bno085_serial_imu]: IMUQ RAW w=0.039856 x=-0.058472 y=-0.992004 z=0.104309 | CORR w=0.660107 x=-0.101940 y=-0.045575 z=-0.742799
+[ERROR] [1770564887.841489189] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.874563359] [bno085_serial_imu]: IMUQ RAW w=0.040161 x=-0.058838 y=-0.991821 z=0.105957 | CORR w=0.659719 x=-0.103321 y=-0.046525 z=-0.742928
+[ERROR] [1770564887.880725172] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.914501805] [bno085_serial_imu]: IMUQ RAW w=0.041199 x=-0.058838 y=-0.991516 z=0.108276 | CORR w=0.659503 x=-0.105695 y=-0.047431 z=-0.742712
+[ERROR] [1770564887.920653918] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.956039665] [bno085_serial_imu]: IMUQ RAW w=0.043579 x=-0.058899 y=-0.991211 z=0.110291 | CORR w=0.659244 x=-0.108803 y=-0.047173 z=-0.742540
+[ERROR] [1770564887.959790071] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564887.992684186] [bno085_serial_imu]: IMUQ RAW w=0.046265 x=-0.059143 y=-0.990967 z=0.111206 | CORR w=0.658899 x=-0.111349 y=-0.045920 z=-0.742540
+[ERROR] [1770564888.002750908] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.031580978] [bno085_serial_imu]: IMUQ RAW w=0.047119 x=-0.058838 y=-0.990906 z=0.111572 | CORR w=0.659072 x=-0.112211 y=-0.045575 z=-0.742281
+[ERROR] [1770564888.041473024] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.071520499] [bno085_serial_imu]: IMUQ RAW w=0.046387 x=-0.058594 y=-0.990906 z=0.111633 | CORR w=0.659244 x=-0.111737 y=-0.046136 z=-0.742109
+[ERROR] [1770564888.081375635] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.113211005] [bno085_serial_imu]: IMUQ RAW w=0.043762 x=-0.058350 y=-0.991150 z=0.111145 | CORR w=0.659589 x=-0.109536 y=-0.047647 z=-0.742109
+[ERROR] [1770564888.120835265] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.156298809] [bno085_serial_imu]: IMUQ RAW w=0.039490 x=-0.057922 y=-0.991455 z=0.110168 | CORR w=0.660108 x=-0.105824 y=-0.049977 z=-0.742022
+[ERROR] [1770564888.160597704] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.190320772] [bno085_serial_imu]: IMUQ RAW w=0.035828 x=-0.057434 y=-0.991760 z=0.108887 | CORR w=0.660668 x=-0.102329 y=-0.051661 z=-0.741892
+[ERROR] [1770564888.202460961] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.232714591] [bno085_serial_imu]: IMUQ RAW w=0.035828 x=-0.057190 y=-0.991882 z=0.107666 | CORR w=0.660927 x=-0.101466 y=-0.050797 z=-0.741806
+[ERROR] [1770564888.241080944] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.271165025] [bno085_serial_imu]: IMUQ RAW w=0.037170 x=-0.056946 y=-0.991943 z=0.106812 | CORR w=0.661143 x=-0.101811 y=-0.049244 z=-0.741677
+[ERROR] [1770564888.281610361] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.311783584] [bno085_serial_imu]: IMUQ RAW w=0.037292 x=-0.056335 y=-0.992004 z=0.106812 | CORR w=0.661618 x=-0.101897 y=-0.049158 z=-0.741288
+[ERROR] [1770564888.321291463] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.351434592] [bno085_serial_imu]: IMUQ RAW w=0.036194 x=-0.055786 y=-0.991943 z=0.107666 | CORR w=0.661963 x=-0.101724 y=-0.050538 z=-0.740856
+[ERROR] [1770564888.361954581] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.394429116] [bno085_serial_imu]: IMUQ RAW w=0.035461 x=-0.055420 y=-0.991943 z=0.108459 | CORR w=0.662222 x=-0.101767 y=-0.051617 z=-0.740597
+[ERROR] [1770564888.400596775] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.430653950] [bno085_serial_imu]: IMUQ RAW w=0.035461 x=-0.055176 y=-0.991821 z=0.109314 | CORR w=0.662308 x=-0.102371 y=-0.052222 z=-0.740339
+[ERROR] [1770564888.442001807] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.477113584] [bno085_serial_imu]: IMUQ RAW w=0.036072 x=-0.055420 y=-0.991699 z=0.110413 | CORR w=0.662049 x=-0.103581 y=-0.052567 z=-0.740425
+[ERROR] [1770564888.480566323] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.510569689] [bno085_serial_imu]: IMUQ RAW w=0.036072 x=-0.055847 y=-0.991577 z=0.111267 | CORR w=0.661661 x=-0.104184 y=-0.053171 z=-0.740641
+[ERROR] [1770564888.523452572] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.552432894] [bno085_serial_imu]: IMUQ RAW w=0.035522 x=-0.056213 y=-0.991577 z=0.111084 | CORR w=0.661402 x=-0.103666 y=-0.053430 z=-0.740899
+[ERROR] [1770564888.561100144] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.591211296] [bno085_serial_imu]: IMUQ RAW w=0.035278 x=-0.056213 y=-0.991699 z=0.110291 | CORR w=0.661488 x=-0.102933 y=-0.053042 z=-0.740986
+[ERROR] [1770564888.602038573] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.632684275] [bno085_serial_imu]: IMUQ RAW w=0.035522 x=-0.055603 y=-0.991760 z=0.109802 | CORR w=0.661963 x=-0.102760 y=-0.052524 z=-0.740597
+[ERROR] [1770564888.641581504] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.671815170] [bno085_serial_imu]: IMUQ RAW w=0.035889 x=-0.054688 y=-0.991821 z=0.109680 | CORR w=0.662653 x=-0.102933 y=-0.052178 z=-0.739994
+[ERROR] [1770564888.682491207] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.711295137] [bno085_serial_imu]: IMUQ RAW w=0.035950 x=-0.053650 y=-0.991821 z=0.109985 | CORR w=0.663387 x=-0.103192 y=-0.052351 z=-0.739260
+[ERROR] [1770564888.721121406] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.753151058] [bno085_serial_imu]: IMUQ RAW w=0.035950 x=-0.052917 y=-0.991821 z=0.110229 | CORR w=0.663905 x=-0.103364 y=-0.052523 z=-0.738741
+[ERROR] [1770564888.761538606] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.790182878] [bno085_serial_imu]: IMUQ RAW w=0.036194 x=-0.052917 y=-0.991821 z=0.110168 | CORR w=0.663905 x=-0.103494 y=-0.052308 z=-0.738741
+[ERROR] [1770564888.802314459] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.831329494] [bno085_serial_imu]: IMUQ RAW w=0.036377 x=-0.053589 y=-0.991882 z=0.109619 | CORR w=0.663473 x=-0.103235 y=-0.051790 z=-0.739260
+[ERROR] [1770564888.844548516] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.871883430] [bno085_serial_imu]: IMUQ RAW w=0.036377 x=-0.054626 y=-0.991882 z=0.109131 | CORR w=0.662740 x=-0.102890 y=-0.051445 z=-0.739993
+[ERROR] [1770564888.881815433] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.912951295] [bno085_serial_imu]: IMUQ RAW w=0.036377 x=-0.055542 y=-0.991821 z=0.108887 | CORR w=0.662049 x=-0.102717 y=-0.051272 z=-0.740597
+[ERROR] [1770564888.921280530] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.955016381] [bno085_serial_imu]: IMUQ RAW w=0.036438 x=-0.056213 y=-0.991760 z=0.109070 | CORR w=0.661532 x=-0.102890 y=-0.051359 z=-0.741029
+[ERROR] [1770564888.961724845] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564888.998073834] [bno085_serial_imu]: IMUQ RAW w=0.036499 x=-0.056458 y=-0.991760 z=0.109009 | CORR w=0.661358 x=-0.102890 y=-0.051272 z=-0.741202
+[ERROR] [1770564889.001945861] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.033829901] [bno085_serial_imu]: IMUQ RAW w=0.036255 x=-0.056335 y=-0.991760 z=0.109009 | CORR w=0.661445 x=-0.102717 y=-0.051445 z=-0.741115
+[ERROR] [1770564889.045182370] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.070647531] [bno085_serial_imu]: IMUQ RAW w=0.036194 x=-0.055969 y=-0.991760 z=0.109314 | CORR w=0.661704 x=-0.102890 y=-0.051704 z=-0.740856
+[ERROR] [1770564889.081642320] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.111786878] [bno085_serial_imu]: IMUQ RAW w=0.036316 x=-0.055359 y=-0.991760 z=0.109741 | CORR w=0.662135 x=-0.103278 y=-0.051919 z=-0.740425
+[ERROR] [1770564889.122740040] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.154878633] [bno085_serial_imu]: IMUQ RAW w=0.036438 x=-0.054810 y=-0.991760 z=0.110046 | CORR w=0.662524 x=-0.103580 y=-0.052049 z=-0.740037
+[ERROR] [1770564889.163734412] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.193481233] [bno085_serial_imu]: IMUQ RAW w=0.036621 x=-0.054443 y=-0.991760 z=0.110046 | CORR w=0.662783 x=-0.103709 y=-0.051919 z=-0.739777
+[ERROR] [1770564889.202877393] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.231284712] [bno085_serial_imu]: IMUQ RAW w=0.036865 x=-0.054382 y=-0.991760 z=0.110046 | CORR w=0.662826 x=-0.103882 y=-0.051747 z=-0.739734
+[ERROR] [1770564889.244544467] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.271774137] [bno085_serial_imu]: IMUQ RAW w=0.035400 x=-0.054688 y=-0.991821 z=0.109863 | CORR w=0.662653 x=-0.102716 y=-0.052653 z=-0.739994
+[ERROR] [1770564889.283010527] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.313246931] [bno085_serial_imu]: IMUQ RAW w=0.034851 x=-0.054993 y=-0.991882 z=0.109497 | CORR w=0.662481 x=-0.102069 y=-0.052783 z=-0.740252
+[ERROR] [1770564889.322687642] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.351987752] [bno085_serial_imu]: IMUQ RAW w=0.034424 x=-0.055298 y=-0.991882 z=0.109192 | CORR w=0.662265 x=-0.101552 y=-0.052869 z=-0.740468
+[ERROR] [1770564889.362514992] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.391655332] [bno085_serial_imu]: IMUQ RAW w=0.033997 x=-0.055542 y=-0.991882 z=0.109070 | CORR w=0.662092 x=-0.101164 y=-0.053085 z=-0.740641
+[ERROR] [1770564889.402739976] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.432934276] [bno085_serial_imu]: IMUQ RAW w=0.033936 x=-0.055603 y=-0.991882 z=0.109375 | CORR w=0.662049 x=-0.101336 y=-0.053343 z=-0.740684
+[ERROR] [1770564889.442496832] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.474468361] [bno085_serial_imu]: IMUQ RAW w=0.033813 x=-0.055603 y=-0.991821 z=0.109680 | CORR w=0.662006 x=-0.101465 y=-0.053646 z=-0.740641
+[ERROR] [1770564889.485255685] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.514131631] [bno085_serial_imu]: IMUQ RAW w=0.033508 x=-0.055603 y=-0.991821 z=0.109741 | CORR w=0.662006 x=-0.101292 y=-0.053905 z=-0.740641
+[ERROR] [1770564889.522093741] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.555545081] [bno085_serial_imu]: IMUQ RAW w=0.033264 x=-0.055542 y=-0.991882 z=0.109375 | CORR w=0.662092 x=-0.100861 y=-0.053819 z=-0.740641
+[ERROR] [1770564889.564915401] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.595202642] [bno085_serial_imu]: IMUQ RAW w=0.033020 x=-0.055481 y=-0.991943 z=0.109009 | CORR w=0.662179 x=-0.100430 y=-0.053732 z=-0.740641
+[ERROR] [1770564889.601972516] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.635620321] [bno085_serial_imu]: IMUQ RAW w=0.032959 x=-0.055115 y=-0.991943 z=0.109009 | CORR w=0.662437 x=-0.100387 y=-0.053775 z=-0.740382
+[ERROR] [1770564889.641777373] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.671831222] [bno085_serial_imu]: IMUQ RAW w=0.033264 x=-0.054749 y=-0.991943 z=0.109436 | CORR w=0.662696 x=-0.100904 y=-0.053862 z=-0.740123
+[ERROR] [1770564889.683044822] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.711913917] [bno085_serial_imu]: IMUQ RAW w=0.033630 x=-0.054565 y=-0.991882 z=0.110046 | CORR w=0.662783 x=-0.101594 y=-0.054034 z=-0.739950
+[ERROR] [1770564889.723383155] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.755678754] [bno085_serial_imu]: IMUQ RAW w=0.033630 x=-0.054871 y=-0.991821 z=0.110168 | CORR w=0.662524 x=-0.101681 y=-0.054121 z=-0.740123
+[ERROR] [1770564889.761769611] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.791798248] [bno085_serial_imu]: IMUQ RAW w=0.033630 x=-0.055237 y=-0.991821 z=0.109924 | CORR w=0.662265 x=-0.101508 y=-0.053948 z=-0.740382
+[ERROR] [1770564889.804702893] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.835763677] [bno085_serial_imu]: IMUQ RAW w=0.033325 x=-0.055542 y=-0.991882 z=0.109314 | CORR w=0.662092 x=-0.100861 y=-0.053732 z=-0.740641
+[ERROR] [1770564889.841801521] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.874045613] [bno085_serial_imu]: IMUQ RAW w=0.033508 x=-0.055542 y=-0.991943 z=0.108948 | CORR w=0.662135 x=-0.100732 y=-0.053344 z=-0.740684
+[ERROR] [1770564889.881816537] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.915385638] [bno085_serial_imu]: IMUQ RAW w=0.033752 x=-0.055298 y=-0.991882 z=0.109253 | CORR w=0.662265 x=-0.101120 y=-0.053387 z=-0.740468
+[ERROR] [1770564889.921751451] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.952000955] [bno085_serial_imu]: IMUQ RAW w=0.033813 x=-0.055176 y=-0.991882 z=0.109497 | CORR w=0.662351 x=-0.101335 y=-0.053517 z=-0.740382
+[ERROR] [1770564889.965308413] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564889.995105422] [bno085_serial_imu]: IMUQ RAW w=0.033752 x=-0.055298 y=-0.991821 z=0.109741 | CORR w=0.662222 x=-0.101465 y=-0.053732 z=-0.740425
+[ERROR] [1770564890.002104284] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.033111346] [bno085_serial_imu]: IMUQ RAW w=0.033508 x=-0.055359 y=-0.991882 z=0.109436 | CORR w=0.662222 x=-0.101077 y=-0.053689 z=-0.740511
+[ERROR] [1770564890.044316152] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.075564233] [bno085_serial_imu]: IMUQ RAW w=0.033447 x=-0.055176 y=-0.992004 z=0.108643 | CORR w=0.662437 x=-0.100473 y=-0.053172 z=-0.740468
+[ERROR] [1770564890.085387866] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.113348596] [bno085_serial_imu]: IMUQ RAW w=0.033569 x=-0.054871 y=-0.992065 z=0.108093 | CORR w=0.662696 x=-0.100170 y=-0.052696 z=-0.740296
+[ERROR] [1770564890.122303786] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.155577159] [bno085_serial_imu]: IMUQ RAW w=0.033691 x=-0.054810 y=-0.992065 z=0.107910 | CORR w=0.662739 x=-0.100127 y=-0.052481 z=-0.740252
+[ERROR] [1770564890.161919260] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.193141862] [bno085_serial_imu]: IMUQ RAW w=0.033997 x=-0.054810 y=-0.992065 z=0.107849 | CORR w=0.662739 x=-0.100300 y=-0.052221 z=-0.740252
+[ERROR] [1770564890.202296967] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.231406928] [bno085_serial_imu]: IMUQ RAW w=0.034180 x=-0.054871 y=-0.992065 z=0.107605 | CORR w=0.662696 x=-0.100257 y=-0.051919 z=-0.740296
+[ERROR] [1770564890.242897076] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.273093141] [bno085_serial_imu]: IMUQ RAW w=0.034607 x=-0.055054 y=-0.992065 z=0.107300 | CORR w=0.662567 x=-0.100343 y=-0.051402 z=-0.740425
+[ERROR] [1770564890.282510250] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.312602274] [bno085_serial_imu]: IMUQ RAW w=0.034485 x=-0.055176 y=-0.992126 z=0.107178 | CORR w=0.662524 x=-0.100171 y=-0.051402 z=-0.740554
+[ERROR] [1770564890.322578674] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.352755381] [bno085_serial_imu]: IMUQ RAW w=0.034302 x=-0.055237 y=-0.992188 z=0.106628 | CORR w=0.662524 x=-0.099653 y=-0.051142 z=-0.740641
+[ERROR] [1770564890.362627773] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.395784387] [bno085_serial_imu]: IMUQ RAW w=0.034424 x=-0.055237 y=-0.992249 z=0.106140 | CORR w=0.662568 x=-0.099394 y=-0.050711 z=-0.740684
+[ERROR] [1770564890.403221299] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.432168180] [bno085_serial_imu]: IMUQ RAW w=0.034607 x=-0.055176 y=-0.992249 z=0.105713 | CORR w=0.662611 x=-0.099221 y=-0.050280 z=-0.740641
+[ERROR] [1770564890.442900426] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.473188125] [bno085_serial_imu]: IMUQ RAW w=0.034424 x=-0.055054 y=-0.992310 z=0.105103 | CORR w=0.662740 x=-0.098660 y=-0.049978 z=-0.740598
+[ERROR] [1770564890.482565961] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.513192737] [bno085_serial_imu]: IMUQ RAW w=0.034302 x=-0.054932 y=-0.992432 z=0.104553 | CORR w=0.662913 x=-0.098185 y=-0.049675 z=-0.740598
+[ERROR] [1770564890.524783240] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.556682688] [bno085_serial_imu]: IMUQ RAW w=0.034241 x=-0.054932 y=-0.992493 z=0.103943 | CORR w=0.662956 x=-0.097711 y=-0.049287 z=-0.740641
+[ERROR] [1770564890.561757054] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.591720652] [bno085_serial_imu]: IMUQ RAW w=0.033936 x=-0.054993 y=-0.992554 z=0.103027 | CORR w=0.662956 x=-0.096847 y=-0.048855 z=-0.740728
+[ERROR] [1770564890.603775723] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.633897489] [bno085_serial_imu]: IMUQ RAW w=0.033325 x=-0.055054 y=-0.992676 z=0.101990 | CORR w=0.662999 x=-0.095682 y=-0.048553 z=-0.740857
+[ERROR] [1770564890.642218573] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.673339209] [bno085_serial_imu]: IMUQ RAW w=0.033020 x=-0.055054 y=-0.992798 z=0.100952 | CORR w=0.663085 x=-0.094733 y=-0.048035 z=-0.740943
+[ERROR] [1770564890.682347190] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.713132458] [bno085_serial_imu]: IMUQ RAW w=0.032959 x=-0.054626 y=-0.992981 z=0.099670 | CORR w=0.663517 x=-0.093783 y=-0.047172 z=-0.740770
+[ERROR] [1770564890.722416494] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.752499068] [bno085_serial_imu]: IMUQ RAW w=0.032837 x=-0.054016 y=-0.993042 z=0.099487 | CORR w=0.663992 x=-0.093567 y=-0.047129 z=-0.740382
+[ERROR] [1770564890.763363772] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.793670212] [bno085_serial_imu]: IMUQ RAW w=0.032898 x=-0.053772 y=-0.992981 z=0.100281 | CORR w=0.664121 x=-0.094172 y=-0.047647 z=-0.740166
+[ERROR] [1770564890.802329753] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.833433351] [bno085_serial_imu]: IMUQ RAW w=0.032959 x=-0.053772 y=-0.992859 z=0.101013 | CORR w=0.664035 x=-0.094733 y=-0.048121 z=-0.740080
+[ERROR] [1770564890.842546525] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.872604281] [bno085_serial_imu]: IMUQ RAW w=0.032715 x=-0.053772 y=-0.992859 z=0.101135 | CORR w=0.664035 x=-0.094646 y=-0.048380 z=-0.740080
+[ERROR] [1770564890.882809151] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.917876044] [bno085_serial_imu]: IMUQ RAW w=0.031921 x=-0.054016 y=-0.992981 z=0.100159 | CORR w=0.663949 x=-0.093395 y=-0.048252 z=-0.740339
+[ERROR] [1770564890.924460838] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.955619287] [bno085_serial_imu]: IMUQ RAW w=0.030762 x=-0.054016 y=-0.993225 z=0.098450 | CORR w=0.664121 x=-0.091367 y=-0.047863 z=-0.740511
+[ERROR] [1770564890.961757196] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564890.992007358] [bno085_serial_imu]: IMUQ RAW w=0.029846 x=-0.053406 y=-0.993347 z=0.097412 | CORR w=0.664639 x=-0.089985 y=-0.047776 z=-0.740166
+[ERROR] [1770564891.003641694] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.035064069] [bno085_serial_imu]: IMUQ RAW w=0.029297 x=-0.052795 y=-0.993469 z=0.096924 | CORR w=0.665157 x=-0.089252 y=-0.047820 z=-0.739820
+[ERROR] [1770564891.043087617] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.073372591] [bno085_serial_imu]: IMUQ RAW w=0.029663 x=-0.052551 y=-0.993408 z=0.097168 | CORR w=0.665286 x=-0.089683 y=-0.047733 z=-0.739605
+[ERROR] [1770564891.082885886] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.114053178] [bno085_serial_imu]: IMUQ RAW w=0.029602 x=-0.052307 y=-0.993469 z=0.096924 | CORR w=0.665502 x=-0.089467 y=-0.047604 z=-0.739475
+[ERROR] [1770564891.122190516] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.153266528] [bno085_serial_imu]: IMUQ RAW w=0.028931 x=-0.052002 y=-0.993591 z=0.096313 | CORR w=0.665804 x=-0.088561 y=-0.047646 z=-0.739346
+[ERROR] [1770564891.163766155] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.194343872] [bno085_serial_imu]: IMUQ RAW w=0.029114 x=-0.051758 y=-0.993591 z=0.096252 | CORR w=0.665976 x=-0.088647 y=-0.047474 z=-0.739173
+[ERROR] [1770564891.201929603] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.232285051] [bno085_serial_imu]: IMUQ RAW w=0.029663 x=-0.051514 y=-0.993530 z=0.096619 | CORR w=0.666106 x=-0.089295 y=-0.047345 z=-0.738958
+[ERROR] [1770564891.244201882] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.273520373] [bno085_serial_imu]: IMUQ RAW w=0.030090 x=-0.051270 y=-0.993530 z=0.096863 | CORR w=0.666278 x=-0.089769 y=-0.047216 z=-0.738785
+[ERROR] [1770564891.283533100] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.312783998] [bno085_serial_imu]: IMUQ RAW w=0.030579 x=-0.051270 y=-0.993530 z=0.096497 | CORR w=0.666278 x=-0.089856 y=-0.046611 z=-0.738785
+[ERROR] [1770564891.323657616] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.352894481] [bno085_serial_imu]: IMUQ RAW w=0.031311 x=-0.051270 y=-0.993408 z=0.097534 | CORR w=0.666192 x=-0.091107 y=-0.046827 z=-0.738699
+[ERROR] [1770564891.363814937] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.393088990] [bno085_serial_imu]: IMUQ RAW w=0.031616 x=-0.051270 y=-0.993286 z=0.098572 | CORR w=0.666106 x=-0.092057 y=-0.047345 z=-0.738613
+[ERROR] [1770564891.403675674] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.435015347] [bno085_serial_imu]: IMUQ RAW w=0.032227 x=-0.051147 y=-0.993225 z=0.099243 | CORR w=0.666150 x=-0.092963 y=-0.047387 z=-0.738483
+[ERROR] [1770564891.443396441] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.472597654] [bno085_serial_imu]: IMUQ RAW w=0.033020 x=-0.051025 y=-0.993164 z=0.099365 | CORR w=0.666193 x=-0.093610 y=-0.046913 z=-0.738353
+[ERROR] [1770564891.482779204] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.513081902] [bno085_serial_imu]: IMUQ RAW w=0.033020 x=-0.051086 y=-0.993225 z=0.098938 | CORR w=0.666193 x=-0.093308 y=-0.046611 z=-0.738439
+[ERROR] [1770564891.523646708] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.552926468] [bno085_serial_imu]: IMUQ RAW w=0.033081 x=-0.051453 y=-0.993164 z=0.099426 | CORR w=0.665890 x=-0.093697 y=-0.046913 z=-0.738656
+[ERROR] [1770564891.563858227] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.596871012] [bno085_serial_imu]: IMUQ RAW w=0.033936 x=-0.051575 y=-0.993042 z=0.100342 | CORR w=0.665718 x=-0.094949 y=-0.046956 z=-0.738656
+[ERROR] [1770564891.602807924] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.631998515] [bno085_serial_imu]: IMUQ RAW w=0.034851 x=-0.051392 y=-0.992920 z=0.101135 | CORR w=0.665761 x=-0.096157 y=-0.046870 z=-0.738440
+[ERROR] [1770564891.646469240] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.673694514] [bno085_serial_imu]: IMUQ RAW w=0.035156 x=-0.050964 y=-0.992920 z=0.101379 | CORR w=0.666063 x=-0.096545 y=-0.046827 z=-0.738137
+[ERROR] [1770564891.683448167] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.712074114] [bno085_serial_imu]: IMUQ RAW w=0.035217 x=-0.051025 y=-0.992981 z=0.100830 | CORR w=0.666063 x=-0.096200 y=-0.046395 z=-0.738224
+[ERROR] [1770564891.724113724] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.753019438] [bno085_serial_imu]: IMUQ RAW w=0.035950 x=-0.051270 y=-0.993103 z=0.099243 | CORR w=0.665976 x=-0.095596 y=-0.044755 z=-0.738483
+[ERROR] [1770564891.763517160] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.792832959] [bno085_serial_imu]: IMUQ RAW w=0.036804 x=-0.051331 y=-0.993164 z=0.098083 | CORR w=0.665976 x=-0.095380 y=-0.043331 z=-0.738569
+[ERROR] [1770564891.803691137] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.832917653] [bno085_serial_imu]: IMUQ RAW w=0.037048 x=-0.051208 y=-0.993286 z=0.096924 | CORR w=0.666150 x=-0.094733 y=-0.042339 z=-0.738569
+[ERROR] [1770564891.843860139] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.872813846] [bno085_serial_imu]: IMUQ RAW w=0.037231 x=-0.050903 y=-0.993286 z=0.096680 | CORR w=0.666365 x=-0.094689 y=-0.042037 z=-0.738353
+[ERROR] [1770564891.883772270] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.913024898] [bno085_serial_imu]: IMUQ RAW w=0.037354 x=-0.051147 y=-0.993286 z=0.096924 | CORR w=0.666193 x=-0.094949 y=-0.042122 z=-0.738526
+[ERROR] [1770564891.923690427] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.954966264] [bno085_serial_imu]: IMUQ RAW w=0.037231 x=-0.051941 y=-0.993286 z=0.096619 | CORR w=0.665631 x=-0.094646 y=-0.041994 z=-0.739087
+[ERROR] [1770564891.963509831] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564891.996958127] [bno085_serial_imu]: IMUQ RAW w=0.037048 x=-0.052612 y=-0.993347 z=0.095459 | CORR w=0.665200 x=-0.093697 y=-0.041303 z=-0.739605
+[ERROR] [1770564892.001881548] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.035732767] [bno085_serial_imu]: IMUQ RAW w=0.037292 x=-0.052979 y=-0.993347 z=0.095154 | CORR w=0.664941 x=-0.093653 y=-0.040915 z=-0.739864
+[ERROR] [1770564892.043024207] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.073812592] [bno085_serial_imu]: IMUQ RAW w=0.037964 x=-0.053101 y=-0.993225 z=0.095886 | CORR w=0.664768 x=-0.094646 y=-0.040957 z=-0.739864
+[ERROR] [1770564892.083695628] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.113873475] [bno085_serial_imu]: IMUQ RAW w=0.038147 x=-0.052734 y=-0.993164 z=0.096863 | CORR w=0.664984 x=-0.095466 y=-0.041518 z=-0.739562
+[ERROR] [1770564892.123759447] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.152579989] [bno085_serial_imu]: IMUQ RAW w=0.037842 x=-0.051453 y=-0.993286 z=0.096375 | CORR w=0.665976 x=-0.094906 y=-0.041389 z=-0.738742
+[ERROR] [1770564892.165359664] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.192560497] [bno085_serial_imu]: IMUQ RAW w=0.037781 x=-0.050293 y=-0.993408 z=0.095520 | CORR w=0.666883 x=-0.094258 y=-0.040828 z=-0.738008
+[ERROR] [1770564892.205770556] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.232697701] [bno085_serial_imu]: IMUQ RAW w=0.037537 x=-0.049561 y=-0.993530 z=0.095093 | CORR w=0.667487 x=-0.093784 y=-0.040698 z=-0.737577
+[ERROR] [1770564892.242155094] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.271432727] [bno085_serial_imu]: IMUQ RAW w=0.037537 x=-0.048767 y=-0.993591 z=0.094666 | CORR w=0.668091 x=-0.093482 y=-0.040396 z=-0.737058
+[ERROR] [1770564892.282648922] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.313212325] [bno085_serial_imu]: IMUQ RAW w=0.037842 x=-0.048096 y=-0.993652 z=0.094360 | CORR w=0.668609 x=-0.093481 y=-0.039964 z=-0.736627
+[ERROR] [1770564892.323178405] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.354107406] [bno085_serial_imu]: IMUQ RAW w=0.038696 x=-0.047974 y=-0.993652 z=0.094238 | CORR w=0.668695 x=-0.093999 y=-0.039274 z=-0.736541
+[ERROR] [1770564892.362665933] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.396500581] [bno085_serial_imu]: IMUQ RAW w=0.039124 x=-0.048645 y=-0.993530 z=0.094727 | CORR w=0.668135 x=-0.094647 y=-0.039317 z=-0.736929
+[ERROR] [1770564892.403262380] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.435618037] [bno085_serial_imu]: IMUQ RAW w=0.038574 x=-0.049927 y=-0.993408 z=0.095581 | CORR w=0.667142 x=-0.094862 y=-0.040310 z=-0.737749
+[ERROR] [1770564892.443235990] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.476221937] [bno085_serial_imu]: IMUQ RAW w=0.038086 x=-0.051025 y=-0.993286 z=0.096497 | CORR w=0.666279 x=-0.095165 y=-0.041303 z=-0.738439
+[ERROR] [1770564892.483199757] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.516459679] [bno085_serial_imu]: IMUQ RAW w=0.038452 x=-0.050964 y=-0.993286 z=0.096313 | CORR w=0.666322 x=-0.095293 y=-0.040914 z=-0.738396
+[ERROR] [1770564892.523163802] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.554151624] [bno085_serial_imu]: IMUQ RAW w=0.038330 x=-0.049805 y=-0.993408 z=0.095886 | CORR w=0.667228 x=-0.094905 y=-0.040698 z=-0.737663
+[ERROR] [1770564892.563730878] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.597095366] [bno085_serial_imu]: IMUQ RAW w=0.038269 x=-0.048828 y=-0.993469 z=0.095520 | CORR w=0.667962 x=-0.094603 y=-0.040483 z=-0.737015
+[ERROR] [1770564892.601781500] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.634687637] [bno085_serial_imu]: IMUQ RAW w=0.038330 x=-0.048035 y=-0.993530 z=0.095459 | CORR w=0.668566 x=-0.094603 y=-0.040396 z=-0.736498
+[ERROR] [1770564892.642521191] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.676847464] [bno085_serial_imu]: IMUQ RAW w=0.038391 x=-0.047485 y=-0.993591 z=0.095276 | CORR w=0.668998 x=-0.094517 y=-0.040224 z=-0.736152
+[ERROR] [1770564892.681894792] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.713696832] [bno085_serial_imu]: IMUQ RAW w=0.038757 x=-0.047241 y=-0.993591 z=0.095276 | CORR w=0.669171 x=-0.094776 y=-0.039965 z=-0.735979
+[ERROR] [1770564892.724610012] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.753377052] [bno085_serial_imu]: IMUQ RAW w=0.039185 x=-0.047485 y=-0.993530 z=0.095520 | CORR w=0.668955 x=-0.095251 y=-0.039835 z=-0.736109
+[ERROR] [1770564892.764058177] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.797033948] [bno085_serial_imu]: IMUQ RAW w=0.039062 x=-0.048218 y=-0.993469 z=0.095703 | CORR w=0.668393 x=-0.095293 y=-0.040051 z=-0.736584
+[ERROR] [1770564892.802719787] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.834402401] [bno085_serial_imu]: IMUQ RAW w=0.039001 x=-0.048889 y=-0.993469 z=0.095459 | CORR w=0.667919 x=-0.095078 y=-0.039922 z=-0.737058
+[ERROR] [1770564892.843377627] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.876336961] [bno085_serial_imu]: IMUQ RAW w=0.038818 x=-0.049316 y=-0.993469 z=0.095032 | CORR w=0.667617 x=-0.094646 y=-0.039749 z=-0.737360
+[ERROR] [1770564892.882737266] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.915202714] [bno085_serial_imu]: IMUQ RAW w=0.038757 x=-0.049194 y=-0.993530 z=0.094971 | CORR w=0.667746 x=-0.094560 y=-0.039749 z=-0.737317
+[ERROR] [1770564892.924282323] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.953480873] [bno085_serial_imu]: IMUQ RAW w=0.039124 x=-0.048706 y=-0.993530 z=0.095154 | CORR w=0.668091 x=-0.094949 y=-0.039619 z=-0.736972
+[ERROR] [1770564892.964602530] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564892.998475913] [bno085_serial_imu]: IMUQ RAW w=0.039246 x=-0.048401 y=-0.993530 z=0.095154 | CORR w=0.668307 x=-0.095035 y=-0.039533 z=-0.736756
+[ERROR] [1770564893.002552196] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.036214235] [bno085_serial_imu]: IMUQ RAW w=0.039429 x=-0.048462 y=-0.993530 z=0.094910 | CORR w=0.668264 x=-0.094992 y=-0.039231 z=-0.736800
+[ERROR] [1770564893.043532541] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.073484011] [bno085_serial_imu]: IMUQ RAW w=0.039551 x=-0.048889 y=-0.993530 z=0.094910 | CORR w=0.667962 x=-0.095078 y=-0.039145 z=-0.737102
+[ERROR] [1770564893.083904532] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.116806925] [bno085_serial_imu]: IMUQ RAW w=0.039673 x=-0.049194 y=-0.993469 z=0.094910 | CORR w=0.667703 x=-0.095165 y=-0.039058 z=-0.737274
+[ERROR] [1770564893.125829983] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.153105261] [bno085_serial_imu]: IMUQ RAW w=0.039978 x=-0.049194 y=-0.993469 z=0.094971 | CORR w=0.667703 x=-0.095423 y=-0.038886 z=-0.737274
+[ERROR] [1770564893.164962075] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.197056900] [bno085_serial_imu]: IMUQ RAW w=0.039734 x=-0.049011 y=-0.993469 z=0.095032 | CORR w=0.667833 x=-0.095294 y=-0.039102 z=-0.737145
+[ERROR] [1770564893.205096980] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.236714515] [bno085_serial_imu]: IMUQ RAW w=0.039429 x=-0.048889 y=-0.993530 z=0.094666 | CORR w=0.667962 x=-0.094819 y=-0.039058 z=-0.737102
+[ERROR] [1770564893.246058925] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.273370379] [bno085_serial_imu]: IMUQ RAW w=0.039368 x=-0.048767 y=-0.993530 z=0.094604 | CORR w=0.668048 x=-0.094733 y=-0.039058 z=-0.737015
+[ERROR] [1770564893.283109192] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.314514946] [bno085_serial_imu]: IMUQ RAW w=0.039368 x=-0.048645 y=-0.993530 z=0.094849 | CORR w=0.668135 x=-0.094906 y=-0.039231 z=-0.736929
+[ERROR] [1770564893.323652478] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.353757836] [bno085_serial_imu]: IMUQ RAW w=0.039673 x=-0.048523 y=-0.993469 z=0.095459 | CORR w=0.668178 x=-0.095553 y=-0.039447 z=-0.736800
+[ERROR] [1770564893.364321529] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.394440337] [bno085_serial_imu]: IMUQ RAW w=0.039612 x=-0.048462 y=-0.993469 z=0.095642 | CORR w=0.668221 x=-0.095639 y=-0.039619 z=-0.736756
+[ERROR] [1770564893.403543907] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.434319483] [bno085_serial_imu]: IMUQ RAW w=0.039185 x=-0.048523 y=-0.993530 z=0.094910 | CORR w=0.668221 x=-0.094819 y=-0.039404 z=-0.736843
+[ERROR] [1770564893.443603861] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.473900513] [bno085_serial_imu]: IMUQ RAW w=0.038757 x=-0.048462 y=-0.993591 z=0.094299 | CORR w=0.668307 x=-0.094085 y=-0.039274 z=-0.736843
+[ERROR] [1770564893.483730437] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.516589709] [bno085_serial_imu]: IMUQ RAW w=0.038635 x=-0.048279 y=-0.993652 z=0.094116 | CORR w=0.668480 x=-0.093869 y=-0.039231 z=-0.736756
+[ERROR] [1770564893.523436175] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.553646432] [bno085_serial_imu]: IMUQ RAW w=0.039062 x=-0.047852 y=-0.993652 z=0.094299 | CORR w=0.668782 x=-0.094300 y=-0.039058 z=-0.736455
+[ERROR] [1770564893.567023197] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.594029773] [bno085_serial_imu]: IMUQ RAW w=0.039612 x=-0.047485 y=-0.993591 z=0.094727 | CORR w=0.668998 x=-0.094992 y=-0.038972 z=-0.736152
+[ERROR] [1770564893.604817144] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.636894589] [bno085_serial_imu]: IMUQ RAW w=0.039795 x=-0.047546 y=-0.993530 z=0.094910 | CORR w=0.668912 x=-0.095251 y=-0.038972 z=-0.736152
+[ERROR] [1770564893.643043536] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.673129803] [bno085_serial_imu]: IMUQ RAW w=0.039307 x=-0.048096 y=-0.993591 z=0.094604 | CORR w=0.668566 x=-0.094689 y=-0.039101 z=-0.736584
+[ERROR] [1770564893.687514511] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.714556225] [bno085_serial_imu]: IMUQ RAW w=0.039062 x=-0.048340 y=-0.993652 z=0.093933 | CORR w=0.668437 x=-0.094042 y=-0.038800 z=-0.736800
+[ERROR] [1770564893.725512437] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.756160051] [bno085_serial_imu]: IMUQ RAW w=0.039185 x=-0.048096 y=-0.993652 z=0.093628 | CORR w=0.668609 x=-0.093913 y=-0.038497 z=-0.736627
+[ERROR] [1770564893.763300931] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.793519572] [bno085_serial_imu]: IMUQ RAW w=0.039856 x=-0.047607 y=-0.993652 z=0.093933 | CORR w=0.668955 x=-0.094603 y=-0.038238 z=-0.736281
+[ERROR] [1770564893.804165419] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.837333654] [bno085_serial_imu]: IMUQ RAW w=0.040161 x=-0.047485 y=-0.993591 z=0.094360 | CORR w=0.668998 x=-0.095121 y=-0.038324 z=-0.736152
+[ERROR] [1770564893.843053040] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.874587413] [bno085_serial_imu]: IMUQ RAW w=0.039795 x=-0.047974 y=-0.993591 z=0.094299 | CORR w=0.668652 x=-0.094819 y=-0.038540 z=-0.736498
+[ERROR] [1770564893.884444921] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.917606343] [bno085_serial_imu]: IMUQ RAW w=0.039734 x=-0.048279 y=-0.993591 z=0.094177 | CORR w=0.668437 x=-0.094689 y=-0.038497 z=-0.736713
+[ERROR] [1770564893.924127907] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.956270408] [bno085_serial_imu]: IMUQ RAW w=0.040100 x=-0.048035 y=-0.993591 z=0.094299 | CORR w=0.668609 x=-0.095034 y=-0.038324 z=-0.736541
+[ERROR] [1770564893.964755764] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564893.994145580] [bno085_serial_imu]: IMUQ RAW w=0.040405 x=-0.047607 y=-0.993591 z=0.094299 | CORR w=0.668912 x=-0.095250 y=-0.038109 z=-0.736238
+[ERROR] [1770564894.003628944] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.035470751] [bno085_serial_imu]: IMUQ RAW w=0.040710 x=-0.047241 y=-0.993591 z=0.094055 | CORR w=0.669171 x=-0.095293 y=-0.037721 z=-0.735979
+[ERROR] [1770564894.043490115] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.073494402] [bno085_serial_imu]: IMUQ RAW w=0.040955 x=-0.047241 y=-0.993591 z=0.093872 | CORR w=0.669171 x=-0.095337 y=-0.037418 z=-0.735979
+[ERROR] [1770564894.084062591] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.116219046] [bno085_serial_imu]: IMUQ RAW w=0.040710 x=-0.047424 y=-0.993652 z=0.093689 | CORR w=0.669084 x=-0.095034 y=-0.037462 z=-0.736152
+[ERROR] [1770564894.123041240] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.153722595] [bno085_serial_imu]: IMUQ RAW w=0.040649 x=-0.047485 y=-0.993652 z=0.093506 | CORR w=0.669041 x=-0.094862 y=-0.037376 z=-0.736195
+[ERROR] [1770564894.163727027] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.193919979] [bno085_serial_imu]: IMUQ RAW w=0.040955 x=-0.047302 y=-0.993652 z=0.093506 | CORR w=0.669171 x=-0.095078 y=-0.037159 z=-0.736066
+[ERROR] [1770564894.203637013] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.235244347] [bno085_serial_imu]: IMUQ RAW w=0.041016 x=-0.047119 y=-0.993713 z=0.093140 | CORR w=0.669343 x=-0.094863 y=-0.036857 z=-0.735979
+[ERROR] [1770564894.245354951] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.273756390] [bno085_serial_imu]: IMUQ RAW w=0.040955 x=-0.047241 y=-0.993713 z=0.092590 | CORR w=0.669257 x=-0.094431 y=-0.036511 z=-0.736066
+[ERROR] [1770564894.283811324] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.316859198] [bno085_serial_imu]: IMUQ RAW w=0.040955 x=-0.047485 y=-0.993713 z=0.092529 | CORR w=0.669084 x=-0.094387 y=-0.036468 z=-0.736238
+[ERROR] [1770564894.323577072] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.353890596] [bno085_serial_imu]: IMUQ RAW w=0.041260 x=-0.047607 y=-0.993652 z=0.093018 | CORR w=0.668955 x=-0.094949 y=-0.036598 z=-0.736281
+[ERROR] [1770564894.364723238] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.396953525] [bno085_serial_imu]: IMUQ RAW w=0.041382 x=-0.047485 y=-0.993591 z=0.094055 | CORR w=0.668998 x=-0.095768 y=-0.037245 z=-0.736152
+[ERROR] [1770564894.405133765] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.437900766] [bno085_serial_imu]: IMUQ RAW w=0.041748 x=-0.047607 y=-0.993530 z=0.094116 | CORR w=0.668869 x=-0.096070 y=-0.037030 z=-0.736195
+[ERROR] [1770564894.443800406] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.477970303] [bno085_serial_imu]: IMUQ RAW w=0.041687 x=-0.047546 y=-0.993530 z=0.094238 | CORR w=0.668912 x=-0.096113 y=-0.037159 z=-0.736152
+[ERROR] [1770564894.484105577] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.516156236] [bno085_serial_imu]: IMUQ RAW w=0.041077 x=-0.047302 y=-0.993591 z=0.094055 | CORR w=0.669127 x=-0.095553 y=-0.037461 z=-0.736022
+[ERROR] [1770564894.524503303] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.554781406] [bno085_serial_imu]: IMUQ RAW w=0.040588 x=-0.046387 y=-0.993652 z=0.093933 | CORR w=0.669818 x=-0.095121 y=-0.037721 z=-0.735419
+[ERROR] [1770564894.563931309] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.597961422] [bno085_serial_imu]: IMUQ RAW w=0.040527 x=-0.045593 y=-0.993774 z=0.093262 | CORR w=0.670465 x=-0.094603 y=-0.037289 z=-0.734943
+[ERROR] [1770564894.602677503] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.637823291] [bno085_serial_imu]: IMUQ RAW w=0.040405 x=-0.044678 y=-0.993896 z=0.092407 | CORR w=0.671198 x=-0.093912 y=-0.036771 z=-0.734383
+[ERROR] [1770564894.643020010] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.674074082] [bno085_serial_imu]: IMUQ RAW w=0.040344 x=-0.044312 y=-0.994019 z=0.091309 | CORR w=0.671544 x=-0.093093 y=-0.036038 z=-0.734211
+[ERROR] [1770564894.684033926] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.716322999] [bno085_serial_imu]: IMUQ RAW w=0.040405 x=-0.044495 y=-0.994080 z=0.090454 | CORR w=0.671458 x=-0.092531 y=-0.035390 z=-0.734383
+[ERROR] [1770564894.724287519] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.754472356] [bno085_serial_imu]: IMUQ RAW w=0.040100 x=-0.045166 y=-0.994080 z=0.090576 | CORR w=0.670984 x=-0.092402 y=-0.035692 z=-0.734858
+[ERROR] [1770564894.766448439] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.794631961] [bno085_serial_imu]: IMUQ RAW w=0.040039 x=-0.045837 y=-0.993958 z=0.091675 | CORR w=0.670423 x=-0.093136 y=-0.036512 z=-0.735246
+[ERROR] [1770564894.805045458] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.835168710] [bno085_serial_imu]: IMUQ RAW w=0.039612 x=-0.046448 y=-0.993835 z=0.092529 | CORR w=0.669904 x=-0.093438 y=-0.037418 z=-0.735591
+[ERROR] [1770564894.846066769] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.877918124] [bno085_serial_imu]: IMUQ RAW w=0.038513 x=-0.046692 y=-0.993896 z=0.092285 | CORR w=0.669774 x=-0.092488 y=-0.038023 z=-0.735807
+[ERROR] [1770564894.883952413] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.914058621] [bno085_serial_imu]: IMUQ RAW w=0.037476 x=-0.046631 y=-0.993958 z=0.091919 | CORR w=0.669861 x=-0.091496 y=-0.038497 z=-0.735808
+[ERROR] [1770564894.925352162] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.957341190] [bno085_serial_imu]: IMUQ RAW w=0.038086 x=-0.046265 y=-0.993958 z=0.091980 | CORR w=0.670120 x=-0.091971 y=-0.038109 z=-0.735549
+[ERROR] [1770564894.964269577] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564894.998106823] [bno085_serial_imu]: IMUQ RAW w=0.037659 x=-0.046265 y=-0.993835 z=0.093201 | CORR w=0.670033 x=-0.092532 y=-0.039274 z=-0.735462
+[ERROR] [1770564895.004054821] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.037613060] [bno085_serial_imu]: IMUQ RAW w=0.037537 x=-0.046631 y=-0.993774 z=0.093933 | CORR w=0.669731 x=-0.092963 y=-0.039878 z=-0.735677
+[ERROR] [1770564895.044283379] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.074618319] [bno085_serial_imu]: IMUQ RAW w=0.037537 x=-0.046936 y=-0.993713 z=0.094421 | CORR w=0.669472 x=-0.093308 y=-0.040223 z=-0.735850
+[ERROR] [1770564895.085503764] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.117361287] [bno085_serial_imu]: IMUQ RAW w=0.037048 x=-0.046692 y=-0.993774 z=0.094177 | CORR w=0.669688 x=-0.092790 y=-0.040396 z=-0.735721
+[ERROR] [1770564895.126035854] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.157033355] [bno085_serial_imu]: IMUQ RAW w=0.036865 x=-0.045898 y=-0.993835 z=0.093628 | CORR w=0.670293 x=-0.092272 y=-0.040138 z=-0.735202
+[ERROR] [1770564895.164187393] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.196865216] [bno085_serial_imu]: IMUQ RAW w=0.036560 x=-0.045288 y=-0.993896 z=0.093872 | CORR w=0.670767 x=-0.092229 y=-0.040526 z=-0.734814
+[ERROR] [1770564895.203797854] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.237282352] [bno085_serial_imu]: IMUQ RAW w=0.036133 x=-0.044922 y=-0.993774 z=0.095032 | CORR w=0.670940 x=-0.092748 y=-0.041648 z=-0.734469
+[ERROR] [1770564895.247392623] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.273413806] [bno085_serial_imu]: IMUQ RAW w=0.035645 x=-0.045044 y=-0.993652 z=0.096558 | CORR w=0.670767 x=-0.093482 y=-0.043072 z=-0.734469
+[ERROR] [1770564895.286935490] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.316260807] [bno085_serial_imu]: IMUQ RAW w=0.035400 x=-0.045898 y=-0.993591 z=0.097229 | CORR w=0.670120 x=-0.093783 y=-0.043720 z=-0.735030
+[ERROR] [1770564895.324395652] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.355554092] [bno085_serial_imu]: IMUQ RAW w=0.035034 x=-0.047119 y=-0.993530 z=0.097107 | CORR w=0.669214 x=-0.093438 y=-0.043892 z=-0.735850
+[ERROR] [1770564895.365052688] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.395050147] [bno085_serial_imu]: IMUQ RAW w=0.034668 x=-0.048279 y=-0.993469 z=0.097168 | CORR w=0.668350 x=-0.093222 y=-0.044194 z=-0.736627
+[ERROR] [1770564895.405070905] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.436465931] [bno085_serial_imu]: IMUQ RAW w=0.034058 x=-0.049194 y=-0.993469 z=0.097412 | CORR w=0.667703 x=-0.092963 y=-0.044798 z=-0.737274
+[ERROR] [1770564895.444643797] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.478363416] [bno085_serial_imu]: IMUQ RAW w=0.033630 x=-0.049622 y=-0.993469 z=0.097290 | CORR w=0.667401 x=-0.092574 y=-0.045014 z=-0.737577
+[ERROR] [1770564895.484139763] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.517025741] [bno085_serial_imu]: IMUQ RAW w=0.033447 x=-0.049561 y=-0.993469 z=0.096985 | CORR w=0.667444 x=-0.092229 y=-0.044928 z=-0.737534
+[ERROR] [1770564895.524292259] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.554541786] [bno085_serial_imu]: IMUQ RAW w=0.033508 x=-0.049011 y=-0.993530 z=0.096558 | CORR w=0.667876 x=-0.091971 y=-0.044583 z=-0.737188
+[ERROR] [1770564895.564512969] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.598150309] [bno085_serial_imu]: IMUQ RAW w=0.033813 x=-0.048096 y=-0.993591 z=0.096558 | CORR w=0.668566 x=-0.092186 y=-0.044367 z=-0.736584
+[ERROR] [1770564895.603671589] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.638355535] [bno085_serial_imu]: IMUQ RAW w=0.033997 x=-0.047241 y=-0.993591 z=0.096985 | CORR w=0.669171 x=-0.092618 y=-0.044539 z=-0.735979
+[ERROR] [1770564895.645856221] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.675542349] [bno085_serial_imu]: IMUQ RAW w=0.034119 x=-0.046814 y=-0.993530 z=0.097473 | CORR w=0.669429 x=-0.093050 y=-0.044798 z=-0.735634
+[ERROR] [1770564895.685147433] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.716933311] [bno085_serial_imu]: IMUQ RAW w=0.034302 x=-0.046814 y=-0.993469 z=0.098022 | CORR w=0.669386 x=-0.093567 y=-0.045057 z=-0.735591
+[ERROR] [1770564895.724257184] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.755587760] [bno085_serial_imu]: IMUQ RAW w=0.034302 x=-0.047119 y=-0.993469 z=0.098267 | CORR w=0.669171 x=-0.093740 y=-0.045230 z=-0.735807
+[ERROR] [1770564895.764904222] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.798041618] [bno085_serial_imu]: IMUQ RAW w=0.034119 x=-0.047607 y=-0.993408 z=0.098450 | CORR w=0.668782 x=-0.093740 y=-0.045489 z=-0.736109
+[ERROR] [1770564895.804851174] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.838244003] [bno085_serial_imu]: IMUQ RAW w=0.033813 x=-0.048035 y=-0.993408 z=0.098511 | CORR w=0.668480 x=-0.093567 y=-0.045748 z=-0.736411
+[ERROR] [1770564895.843759461] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.874146665] [bno085_serial_imu]: IMUQ RAW w=0.033630 x=-0.048279 y=-0.993408 z=0.098633 | CORR w=0.668307 x=-0.093524 y=-0.045964 z=-0.736584
+[ERROR] [1770564895.886174629] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.916169172] [bno085_serial_imu]: IMUQ RAW w=0.033630 x=-0.048340 y=-0.993347 z=0.098694 | CORR w=0.668221 x=-0.093567 y=-0.046007 z=-0.736584
+[ERROR] [1770564895.924553935] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.955502147] [bno085_serial_imu]: IMUQ RAW w=0.034302 x=-0.048096 y=-0.993347 z=0.098572 | CORR w=0.668393 x=-0.093956 y=-0.045446 z=-0.736411
+[ERROR] [1770564895.964712705] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564895.998007668] [bno085_serial_imu]: IMUQ RAW w=0.035522 x=-0.047729 y=-0.993408 z=0.097900 | CORR w=0.668696 x=-0.094344 y=-0.044108 z=-0.736195
+[ERROR] [1770564896.004221925] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.037571577] [bno085_serial_imu]: IMUQ RAW w=0.036560 x=-0.047241 y=-0.993530 z=0.096558 | CORR w=0.669127 x=-0.094129 y=-0.042425 z=-0.735936
+[ERROR] [1770564896.044008149] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.074277251] [bno085_serial_imu]: IMUQ RAW w=0.036682 x=-0.046631 y=-0.993713 z=0.095276 | CORR w=0.669688 x=-0.093308 y=-0.041432 z=-0.735634
+[ERROR] [1770564896.085805997] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.118438132] [bno085_serial_imu]: IMUQ RAW w=0.036438 x=-0.046448 y=-0.993774 z=0.094360 | CORR w=0.669861 x=-0.092488 y=-0.040957 z=-0.735548
+[ERROR] [1770564896.124053571] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.155811778] [bno085_serial_imu]: IMUQ RAW w=0.036743 x=-0.046265 y=-0.993835 z=0.093628 | CORR w=0.670033 x=-0.092186 y=-0.040224 z=-0.735462
+[ERROR] [1770564896.167319708] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.198043322] [bno085_serial_imu]: IMUQ RAW w=0.037659 x=-0.046204 y=-0.993835 z=0.093262 | CORR w=0.670076 x=-0.092575 y=-0.039317 z=-0.735419
+[ERROR] [1770564896.203876700] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.236637402] [bno085_serial_imu]: IMUQ RAW w=0.038452 x=-0.046204 y=-0.993774 z=0.093506 | CORR w=0.670033 x=-0.093308 y=-0.038929 z=-0.735375
+[ERROR] [1770564896.244620346] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.277416206] [bno085_serial_imu]: IMUQ RAW w=0.038696 x=-0.046448 y=-0.993591 z=0.095276 | CORR w=0.669731 x=-0.094733 y=-0.040008 z=-0.735419
+[ERROR] [1770564896.284823102] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.317947233] [bno085_serial_imu]: IMUQ RAW w=0.038818 x=-0.046387 y=-0.993469 z=0.096741 | CORR w=0.669688 x=-0.095855 y=-0.040958 z=-0.735289
+[ERROR] [1770564896.325167453] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.354384982] [bno085_serial_imu]: IMUQ RAW w=0.039185 x=-0.046265 y=-0.993530 z=0.095886 | CORR w=0.669818 x=-0.095510 y=-0.040094 z=-0.735246
+[ERROR] [1770564896.365221706] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.396395236] [bno085_serial_imu]: IMUQ RAW w=0.039612 x=-0.046509 y=-0.993713 z=0.094116 | CORR w=0.669774 x=-0.094560 y=-0.038540 z=-0.735548
+[ERROR] [1770564896.405938169] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.435069559] [bno085_serial_imu]: IMUQ RAW w=0.039734 x=-0.046936 y=-0.993713 z=0.093689 | CORR w=0.669472 x=-0.094344 y=-0.038152 z=-0.735850
+[ERROR] [1770564896.445019854] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.477036881] [bno085_serial_imu]: IMUQ RAW w=0.039246 x=-0.047241 y=-0.993591 z=0.095032 | CORR w=0.669171 x=-0.094949 y=-0.039447 z=-0.735979
+[ERROR] [1770564896.484042429] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.516202078] [bno085_serial_imu]: IMUQ RAW w=0.039307 x=-0.046814 y=-0.993530 z=0.095886 | CORR w=0.669429 x=-0.095596 y=-0.040007 z=-0.735634
+[ERROR] [1770564896.524317726] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.556590378] [bno085_serial_imu]: IMUQ RAW w=0.039490 x=-0.046387 y=-0.993530 z=0.095825 | CORR w=0.669731 x=-0.095682 y=-0.039835 z=-0.735332
+[ERROR] [1770564896.564604773] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.594620669] [bno085_serial_imu]: IMUQ RAW w=0.039490 x=-0.046082 y=-0.993652 z=0.094971 | CORR w=0.670033 x=-0.095078 y=-0.039231 z=-0.735203
+[ERROR] [1770564896.604827861] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.640697759] [bno085_serial_imu]: IMUQ RAW w=0.039551 x=-0.045837 y=-0.993713 z=0.094238 | CORR w=0.670250 x=-0.094603 y=-0.038670 z=-0.735073
+[ERROR] [1770564896.644032440] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.676929702] [bno085_serial_imu]: IMUQ RAW w=0.040100 x=-0.045532 y=-0.993713 z=0.093994 | CORR w=0.670465 x=-0.094819 y=-0.038109 z=-0.734857
+[ERROR] [1770564896.686883610] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.718872252] [bno085_serial_imu]: IMUQ RAW w=0.040833 x=-0.045532 y=-0.993652 z=0.094238 | CORR w=0.670422 x=-0.095510 y=-0.037763 z=-0.734814
+[ERROR] [1770564896.723843141] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.754247719] [bno085_serial_imu]: IMUQ RAW w=0.041077 x=-0.045654 y=-0.993591 z=0.094971 | CORR w=0.670293 x=-0.096200 y=-0.038109 z=-0.734857
+[ERROR] [1770564896.766281431] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.795745302] [bno085_serial_imu]: IMUQ RAW w=0.040894 x=-0.045959 y=-0.993530 z=0.095215 | CORR w=0.670034 x=-0.096244 y=-0.038411 z=-0.735030
+[ERROR] [1770564896.805818922] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.838073958] [bno085_serial_imu]: IMUQ RAW w=0.041931 x=-0.046326 y=-0.993530 z=0.094788 | CORR w=0.669774 x=-0.096675 y=-0.037376 z=-0.735289
+[ERROR] [1770564896.845340901] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.874486228] [bno085_serial_imu]: IMUQ RAW w=0.041992 x=-0.046814 y=-0.993591 z=0.094116 | CORR w=0.669472 x=-0.096243 y=-0.036857 z=-0.735677
+[ERROR] [1770564896.888712926] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.914272297] [bno085_serial_imu]: IMUQ RAW w=0.041626 x=-0.047485 y=-0.993591 z=0.093872 | CORR w=0.668998 x=-0.095812 y=-0.036944 z=-0.736152
+[ERROR] [1770564896.926325367] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.958281100] [bno085_serial_imu]: IMUQ RAW w=0.041321 x=-0.047729 y=-0.993591 z=0.094055 | CORR w=0.668825 x=-0.095725 y=-0.037289 z=-0.736324
+[ERROR] [1770564896.964019719] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564896.995273453] [bno085_serial_imu]: IMUQ RAW w=0.041138 x=-0.047424 y=-0.993530 z=0.094421 | CORR w=0.668998 x=-0.095855 y=-0.037677 z=-0.736066
+[ERROR] [1770564897.007178025] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.036874759] [bno085_serial_imu]: IMUQ RAW w=0.041016 x=-0.046875 y=-0.993469 z=0.095459 | CORR w=0.669343 x=-0.096502 y=-0.038497 z=-0.735634
+[ERROR] [1770564897.046200159] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.075872038] [bno085_serial_imu]: IMUQ RAW w=0.040344 x=-0.046387 y=-0.993408 z=0.096558 | CORR w=0.669645 x=-0.096804 y=-0.039749 z=-0.735246
+[ERROR] [1770564897.085645874] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.117612834] [bno085_serial_imu]: IMUQ RAW w=0.039551 x=-0.046204 y=-0.993408 z=0.096863 | CORR w=0.669774 x=-0.096459 y=-0.040526 z=-0.735117
+[ERROR] [1770564897.125083551] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.163215299] [bno085_serial_imu]: IMUQ RAW w=0.038940 x=-0.046448 y=-0.993530 z=0.096375 | CORR w=0.669688 x=-0.095682 y=-0.040613 z=-0.735375
+[ERROR] [1770564897.168273269] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.194184764] [bno085_serial_imu]: IMUQ RAW w=0.038696 x=-0.046875 y=-0.993530 z=0.096191 | CORR w=0.669386 x=-0.095380 y=-0.040655 z=-0.735677
+[ERROR] [1770564897.207752128] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.237227791] [bno085_serial_imu]: IMUQ RAW w=0.038757 x=-0.047058 y=-0.993469 z=0.096741 | CORR w=0.669214 x=-0.095812 y=-0.041001 z=-0.735764
+[ERROR] [1770564897.245570100] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.279365205] [bno085_serial_imu]: IMUQ RAW w=0.038696 x=-0.047180 y=-0.993408 z=0.097229 | CORR w=0.669084 x=-0.096113 y=-0.041389 z=-0.735807
+[ERROR] [1770564897.286152475] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.315255691] [bno085_serial_imu]: IMUQ RAW w=0.038452 x=-0.047119 y=-0.993408 z=0.097229 | CORR w=0.669127 x=-0.095941 y=-0.041562 z=-0.735764
+[ERROR] [1770564897.326139442] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.355333477] [bno085_serial_imu]: IMUQ RAW w=0.038391 x=-0.047058 y=-0.993408 z=0.097168 | CORR w=0.669171 x=-0.095855 y=-0.041562 z=-0.735721
+[ERROR] [1770564897.367365591] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.394445832] [bno085_serial_imu]: IMUQ RAW w=0.037781 x=-0.047058 y=-0.993469 z=0.097107 | CORR w=0.669214 x=-0.095380 y=-0.041950 z=-0.735764
+[ERROR] [1770564897.406190910] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.438362711] [bno085_serial_imu]: IMUQ RAW w=0.037354 x=-0.046997 y=-0.993469 z=0.096924 | CORR w=0.669257 x=-0.094949 y=-0.042122 z=-0.735721
+[ERROR] [1770564897.444689233] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.474054999] [bno085_serial_imu]: IMUQ RAW w=0.037537 x=-0.046631 y=-0.993469 z=0.097046 | CORR w=0.669516 x=-0.095165 y=-0.042079 z=-0.735462
+[ERROR] [1770564897.486893423] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.516086474] [bno085_serial_imu]: IMUQ RAW w=0.037415 x=-0.046326 y=-0.993469 z=0.097107 | CORR w=0.669731 x=-0.095121 y=-0.042209 z=-0.735246
+[ERROR] [1770564897.526073592] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.555940287] [bno085_serial_imu]: IMUQ RAW w=0.037170 x=-0.046265 y=-0.993530 z=0.096802 | CORR w=0.669818 x=-0.094733 y=-0.042166 z=-0.735246
+[ERROR] [1770564897.566243510] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.595381479] [bno085_serial_imu]: IMUQ RAW w=0.037231 x=-0.046448 y=-0.993530 z=0.096497 | CORR w=0.669688 x=-0.094560 y=-0.041907 z=-0.735375
+[ERROR] [1770564897.605935756] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.635136486] [bno085_serial_imu]: IMUQ RAW w=0.037231 x=-0.046570 y=-0.993530 z=0.096802 | CORR w=0.669602 x=-0.094776 y=-0.042123 z=-0.735462
+[ERROR] [1770564897.646020754] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.678358023] [bno085_serial_imu]: IMUQ RAW w=0.037170 x=-0.046570 y=-0.993469 z=0.097046 | CORR w=0.669559 x=-0.094905 y=-0.042339 z=-0.735419
+[ERROR] [1770564897.684891826] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.716141178] [bno085_serial_imu]: IMUQ RAW w=0.037048 x=-0.046448 y=-0.993530 z=0.096863 | CORR w=0.669688 x=-0.094689 y=-0.042296 z=-0.735375
+[ERROR] [1770564897.726915332] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.756449092] [bno085_serial_imu]: IMUQ RAW w=0.037170 x=-0.046204 y=-0.993530 z=0.096741 | CORR w=0.669861 x=-0.094689 y=-0.042123 z=-0.735203
+[ERROR] [1770564897.765956670] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.796104014] [bno085_serial_imu]: IMUQ RAW w=0.037231 x=-0.046082 y=-0.993530 z=0.096680 | CORR w=0.669947 x=-0.094689 y=-0.042037 z=-0.735117
+[ERROR] [1770564897.805957085] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.836359680] [bno085_serial_imu]: IMUQ RAW w=0.037170 x=-0.046143 y=-0.993530 z=0.096619 | CORR w=0.669904 x=-0.094603 y=-0.042037 z=-0.735160
+[ERROR] [1770564897.845859024] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.875098533] [bno085_serial_imu]: IMUQ RAW w=0.037354 x=-0.046326 y=-0.993530 z=0.096497 | CORR w=0.669774 x=-0.094647 y=-0.041820 z=-0.735289
+[ERROR] [1770564897.886288918] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.915320658] [bno085_serial_imu]: IMUQ RAW w=0.037415 x=-0.046509 y=-0.993591 z=0.095947 | CORR w=0.669688 x=-0.094301 y=-0.041388 z=-0.735462
+[ERROR] [1770564897.925695036] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.957143757] [bno085_serial_imu]: IMUQ RAW w=0.037170 x=-0.046631 y=-0.993652 z=0.095398 | CORR w=0.669645 x=-0.093740 y=-0.041173 z=-0.735591
+[ERROR] [1770564897.968728137] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564897.994200542] [bno085_serial_imu]: IMUQ RAW w=0.037415 x=-0.046570 y=-0.993652 z=0.095398 | CORR w=0.669688 x=-0.093913 y=-0.041000 z=-0.735548
+[ERROR] [1770564898.006224890] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.038436624] [bno085_serial_imu]: IMUQ RAW w=0.037781 x=-0.046265 y=-0.993591 z=0.095764 | CORR w=0.669861 x=-0.094431 y=-0.041000 z=-0.735289
+[ERROR] [1770564898.045123142] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.076546727] [bno085_serial_imu]: IMUQ RAW w=0.037842 x=-0.046021 y=-0.993652 z=0.095581 | CORR w=0.670076 x=-0.094344 y=-0.040828 z=-0.735160
+[ERROR] [1770564898.086013614] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.119134515] [bno085_serial_imu]: IMUQ RAW w=0.038025 x=-0.046021 y=-0.993652 z=0.095459 | CORR w=0.670076 x=-0.094387 y=-0.040612 z=-0.735160
+[ERROR] [1770564898.125334997] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.156486306] [bno085_serial_imu]: IMUQ RAW w=0.038086 x=-0.046326 y=-0.993652 z=0.095032 | CORR w=0.669861 x=-0.094129 y=-0.040267 z=-0.735375
+[ERROR] [1770564898.165779195] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.200843809] [bno085_serial_imu]: IMUQ RAW w=0.037781 x=-0.046875 y=-0.993713 z=0.094421 | CORR w=0.669516 x=-0.093481 y=-0.040051 z=-0.735807
+[ERROR] [1770564898.205024029] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.235537100] [bno085_serial_imu]: IMUQ RAW w=0.037903 x=-0.047363 y=-0.993713 z=0.093872 | CORR w=0.669171 x=-0.093179 y=-0.039576 z=-0.736152
+[ERROR] [1770564898.249246857] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.278564923] [bno085_serial_imu]: IMUQ RAW w=0.038086 x=-0.047546 y=-0.993713 z=0.094055 | CORR w=0.669041 x=-0.093438 y=-0.039576 z=-0.736281
+[ERROR] [1770564898.288693686] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.319132062] [bno085_serial_imu]: IMUQ RAW w=0.038330 x=-0.047424 y=-0.993652 z=0.094604 | CORR w=0.669084 x=-0.093999 y=-0.039792 z=-0.736152
+[ERROR] [1770564898.325596361] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.358586188] [bno085_serial_imu]: IMUQ RAW w=0.038086 x=-0.047180 y=-0.993652 z=0.094971 | CORR w=0.669257 x=-0.094086 y=-0.040224 z=-0.735979
+[ERROR] [1770564898.365598619] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.396100434] [bno085_serial_imu]: IMUQ RAW w=0.037781 x=-0.046936 y=-0.993652 z=0.094727 | CORR w=0.669429 x=-0.093697 y=-0.040267 z=-0.735807
+[ERROR] [1770564898.406118774] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.439937181] [bno085_serial_imu]: IMUQ RAW w=0.037720 x=-0.046753 y=-0.993713 z=0.094543 | CORR w=0.669602 x=-0.093524 y=-0.040180 z=-0.735721
+[ERROR] [1770564898.444976242] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.479036126] [bno085_serial_imu]: IMUQ RAW w=0.037537 x=-0.046570 y=-0.993713 z=0.094849 | CORR w=0.669731 x=-0.093611 y=-0.040526 z=-0.735591
+[ERROR] [1770564898.485315579] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.517971014] [bno085_serial_imu]: IMUQ RAW w=0.037292 x=-0.046509 y=-0.993713 z=0.095093 | CORR w=0.669774 x=-0.093610 y=-0.040871 z=-0.735548
+[ERROR] [1770564898.525657127] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.555474146] [bno085_serial_imu]: IMUQ RAW w=0.037048 x=-0.046387 y=-0.993713 z=0.095032 | CORR w=0.669861 x=-0.093395 y=-0.041001 z=-0.735462
+[ERROR] [1770564898.566989415] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.598497205] [bno085_serial_imu]: IMUQ RAW w=0.036682 x=-0.046265 y=-0.993774 z=0.094666 | CORR w=0.669990 x=-0.092877 y=-0.041001 z=-0.735419
+[ERROR] [1770564898.605606638] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.636814843] [bno085_serial_imu]: IMUQ RAW w=0.036438 x=-0.046082 y=-0.993835 z=0.094299 | CORR w=0.670163 x=-0.092445 y=-0.040914 z=-0.735332
+[ERROR] [1770564898.645579746] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.679109016] [bno085_serial_imu]: IMUQ RAW w=0.036560 x=-0.045776 y=-0.993835 z=0.094360 | CORR w=0.670379 x=-0.092574 y=-0.040871 z=-0.735116
+[ERROR] [1770564898.685159727] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.722725609] [bno085_serial_imu]: IMUQ RAW w=0.036804 x=-0.045776 y=-0.993774 z=0.094788 | CORR w=0.670336 x=-0.093050 y=-0.041001 z=-0.735073
+[ERROR] [1770564898.725289656] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.755420198] [bno085_serial_imu]: IMUQ RAW w=0.036865 x=-0.046265 y=-0.993713 z=0.094910 | CORR w=0.669947 x=-0.093179 y=-0.041044 z=-0.735375
+[ERROR] [1770564898.767845506] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.796694913] [bno085_serial_imu]: IMUQ RAW w=0.036926 x=-0.047180 y=-0.993652 z=0.095032 | CORR w=0.669257 x=-0.093308 y=-0.041087 z=-0.735979
+[ERROR] [1770564898.805621264] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.838601723] [bno085_serial_imu]: IMUQ RAW w=0.036987 x=-0.047913 y=-0.993591 z=0.095337 | CORR w=0.668695 x=-0.093567 y=-0.041260 z=-0.736455
+[ERROR] [1770564898.845022495] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.875365391] [bno085_serial_imu]: IMUQ RAW w=0.036682 x=-0.047791 y=-0.993591 z=0.095398 | CORR w=0.668782 x=-0.093395 y=-0.041518 z=-0.736368
+[ERROR] [1770564898.886633294] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.918646137] [bno085_serial_imu]: IMUQ RAW w=0.036499 x=-0.046631 y=-0.993652 z=0.095398 | CORR w=0.669645 x=-0.093265 y=-0.041648 z=-0.735591
+[ERROR] [1770564898.926392134] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.957731187] [bno085_serial_imu]: IMUQ RAW w=0.036499 x=-0.045227 y=-0.993713 z=0.095398 | CORR w=0.670681 x=-0.093265 y=-0.041648 z=-0.734642
+[ERROR] [1770564898.966132279] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564898.995739869] [bno085_serial_imu]: IMUQ RAW w=0.036255 x=-0.044250 y=-0.993774 z=0.095581 | CORR w=0.671415 x=-0.093222 y=-0.041950 z=-0.733994
+[ERROR] [1770564899.006216390] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.038711391] [bno085_serial_imu]: IMUQ RAW w=0.036194 x=-0.044006 y=-0.993835 z=0.095215 | CORR w=0.671631 x=-0.092920 y=-0.041734 z=-0.733864
+[ERROR] [1770564899.045284990] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.076508182] [bno085_serial_imu]: IMUQ RAW w=0.036499 x=-0.044128 y=-0.993896 z=0.094543 | CORR w=0.671587 x=-0.092661 y=-0.041043 z=-0.733994
+[ERROR] [1770564899.085985185] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.119403098] [bno085_serial_imu]: IMUQ RAW w=0.037170 x=-0.044434 y=-0.993896 z=0.094177 | CORR w=0.671371 x=-0.092876 y=-0.040310 z=-0.734210
+[ERROR] [1770564899.126385861] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.155541372] [bno085_serial_imu]: IMUQ RAW w=0.038818 x=-0.044739 y=-0.993835 z=0.093933 | CORR w=0.671112 x=-0.093869 y=-0.038972 z=-0.734383
+[ERROR] [1770564899.166433200] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.199216277] [bno085_serial_imu]: IMUQ RAW w=0.040466 x=-0.045227 y=-0.993774 z=0.093750 | CORR w=0.670724 x=-0.094905 y=-0.037677 z=-0.734685
+[ERROR] [1770564899.206114356] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.240875605] [bno085_serial_imu]: IMUQ RAW w=0.041687 x=-0.045776 y=-0.993713 z=0.093445 | CORR w=0.670293 x=-0.095553 y=-0.036598 z=-0.735030
+[ERROR] [1770564899.245606703] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.277705255] [bno085_serial_imu]: IMUQ RAW w=0.042175 x=-0.046570 y=-0.993652 z=0.093628 | CORR w=0.669688 x=-0.096027 y=-0.036383 z=-0.735548
+[ERROR] [1770564899.287089293] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.319123573] [bno085_serial_imu]: IMUQ RAW w=0.042175 x=-0.047241 y=-0.993530 z=0.094055 | CORR w=0.669127 x=-0.096329 y=-0.036685 z=-0.735936
+[ERROR] [1770564899.326175863] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.358761718] [bno085_serial_imu]: IMUQ RAW w=0.041687 x=-0.047485 y=-0.993530 z=0.094299 | CORR w=0.668955 x=-0.096157 y=-0.037202 z=-0.736109
+[ERROR] [1770564899.366421589] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.396478556] [bno085_serial_imu]: IMUQ RAW w=0.040955 x=-0.047180 y=-0.993591 z=0.094482 | CORR w=0.669214 x=-0.095768 y=-0.037849 z=-0.735936
+[ERROR] [1770564899.406873154] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.436081668] [bno085_serial_imu]: IMUQ RAW w=0.041016 x=-0.046326 y=-0.993591 z=0.094910 | CORR w=0.669818 x=-0.096114 y=-0.038109 z=-0.735332
+[ERROR] [1770564899.447369182] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.475808048] [bno085_serial_imu]: IMUQ RAW w=0.041138 x=-0.045410 y=-0.993591 z=0.094727 | CORR w=0.670465 x=-0.096071 y=-0.037893 z=-0.734685
+[ERROR] [1770564899.487749367] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.519386747] [bno085_serial_imu]: IMUQ RAW w=0.041870 x=-0.044617 y=-0.993774 z=0.093262 | CORR w=0.671155 x=-0.095553 y=-0.036340 z=-0.734253
+[ERROR] [1770564899.528439879] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.558627639] [bno085_serial_imu]: IMUQ RAW w=0.042786 x=-0.044434 y=-0.993958 z=0.090759 | CORR w=0.671415 x=-0.094431 y=-0.033922 z=-0.734254
+[ERROR] [1770564899.565495808] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.595585076] [bno085_serial_imu]: IMUQ RAW w=0.043335 x=-0.044617 y=-0.994080 z=0.088989 | CORR w=0.671372 x=-0.093567 y=-0.032282 z=-0.734470
+[ERROR] [1770564899.606518948] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.636792740] [bno085_serial_imu]: IMUQ RAW w=0.042908 x=-0.045227 y=-0.994141 z=0.088196 | CORR w=0.670984 x=-0.092705 y=-0.032023 z=-0.734944
+[ERROR] [1770564899.645647588] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.676154269] [bno085_serial_imu]: IMUQ RAW w=0.042847 x=-0.046082 y=-0.994080 z=0.088562 | CORR w=0.670336 x=-0.092920 y=-0.032325 z=-0.735506
+[ERROR] [1770564899.686410209] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.718723816] [bno085_serial_imu]: IMUQ RAW w=0.043457 x=-0.046875 y=-0.993896 z=0.090088 | CORR w=0.669645 x=-0.094431 y=-0.032973 z=-0.735936
+[ERROR] [1770564899.726466161] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.757745503] [bno085_serial_imu]: IMUQ RAW w=0.043579 x=-0.047485 y=-0.993713 z=0.091736 | CORR w=0.669084 x=-0.095682 y=-0.034052 z=-0.736238
+[ERROR] [1770564899.767260716] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.798618317] [bno085_serial_imu]: IMUQ RAW w=0.042969 x=-0.047363 y=-0.993652 z=0.092590 | CORR w=0.669127 x=-0.095855 y=-0.035087 z=-0.736109
+[ERROR] [1770564899.810148744] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.835719324] [bno085_serial_imu]: IMUQ RAW w=0.041870 x=-0.046814 y=-0.993713 z=0.092712 | CORR w=0.669559 x=-0.095164 y=-0.035951 z=-0.735764
+[ERROR] [1770564899.847507000] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.876001857] [bno085_serial_imu]: IMUQ RAW w=0.041382 x=-0.046143 y=-0.993896 z=0.091248 | CORR w=0.670163 x=-0.093784 y=-0.035261 z=-0.735419
+[ERROR] [1770564899.886138700] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.917565687] [bno085_serial_imu]: IMUQ RAW w=0.041626 x=-0.045654 y=-0.994019 z=0.090088 | CORR w=0.670595 x=-0.093136 y=-0.034268 z=-0.735160
+[ERROR] [1770564899.926289653] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.956112076] [bno085_serial_imu]: IMUQ RAW w=0.041565 x=-0.045837 y=-0.993958 z=0.090454 | CORR w=0.670423 x=-0.093352 y=-0.034570 z=-0.735246
+[ERROR] [1770564899.968867377] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564899.996023427] [bno085_serial_imu]: IMUQ RAW w=0.041565 x=-0.046448 y=-0.993774 z=0.091980 | CORR w=0.669861 x=-0.094431 y=-0.035649 z=-0.735548
+[ERROR] [1770564900.006462173] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.037558075] [bno085_serial_imu]: IMUQ RAW w=0.041626 x=-0.046997 y=-0.993591 z=0.093872 | CORR w=0.669343 x=-0.095812 y=-0.036944 z=-0.735807
+[ERROR] [1770564900.046273411] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.078018287] [bno085_serial_imu]: IMUQ RAW w=0.041443 x=-0.046997 y=-0.993591 z=0.094238 | CORR w=0.669343 x=-0.095941 y=-0.037332 z=-0.735807
+[ERROR] [1770564900.086730227] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.118404827] [bno085_serial_imu]: IMUQ RAW w=0.040649 x=-0.046387 y=-0.993713 z=0.093140 | CORR w=0.669861 x=-0.094603 y=-0.037117 z=-0.735462
+[ERROR] [1770564900.127002709] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.157491993] [bno085_serial_imu]: IMUQ RAW w=0.039795 x=-0.045227 y=-0.993896 z=0.092468 | CORR w=0.670810 x=-0.093524 y=-0.037245 z=-0.734771
+[ERROR] [1770564900.166140600] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.197158798] [bno085_serial_imu]: IMUQ RAW w=0.039612 x=-0.043884 y=-0.993958 z=0.092773 | CORR w=0.671804 x=-0.093610 y=-0.037591 z=-0.733865
+[ERROR] [1770564900.205340988] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.237073490] [bno085_serial_imu]: IMUQ RAW w=0.039368 x=-0.043274 y=-0.993896 z=0.093445 | CORR w=0.672191 x=-0.093913 y=-0.038238 z=-0.733390
+[ERROR] [1770564900.246125301] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.281774703] [bno085_serial_imu]: IMUQ RAW w=0.039307 x=-0.043335 y=-0.993896 z=0.093506 | CORR w=0.672148 x=-0.093913 y=-0.038324 z=-0.733433
+[ERROR] [1770564900.284892135] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.321310755] [bno085_serial_imu]: IMUQ RAW w=0.036743 x=-0.044312 y=-0.993958 z=0.093567 | CORR w=0.671501 x=-0.092143 y=-0.040181 z=-0.734168
+[ERROR] [1770564900.328318495] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.359231025] [bno085_serial_imu]: IMUQ RAW w=0.035889 x=-0.045349 y=-0.994019 z=0.092834 | CORR w=0.670811 x=-0.091021 y=-0.040266 z=-0.734944
+[ERROR] [1770564900.366549992] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.399837677] [bno085_serial_imu]: IMUQ RAW w=0.035522 x=-0.045959 y=-0.994080 z=0.091797 | CORR w=0.670423 x=-0.090028 y=-0.039792 z=-0.735419
+[ERROR] [1770564900.409382464] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.437897520] [bno085_serial_imu]: IMUQ RAW w=0.034973 x=-0.046021 y=-0.994080 z=0.091797 | CORR w=0.670379 x=-0.089640 y=-0.040181 z=-0.735462
+[ERROR] [1770564900.446928269] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.477244519] [bno085_serial_imu]: IMUQ RAW w=0.034180 x=-0.045349 y=-0.994019 z=0.093018 | CORR w=0.670811 x=-0.089943 y=-0.041605 z=-0.734944
+[ERROR] [1770564900.487134833] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.520552050] [bno085_serial_imu]: IMUQ RAW w=0.033325 x=-0.044067 y=-0.993958 z=0.094604 | CORR w=0.671674 x=-0.090459 y=-0.043331 z=-0.733995
+[ERROR] [1770564900.526308310] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.556588644] [bno085_serial_imu]: IMUQ RAW w=0.033325 x=-0.042847 y=-0.994019 z=0.094849 | CORR w=0.672580 x=-0.090633 y=-0.043504 z=-0.733175
+[ERROR] [1770564900.567403561] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.600343547] [bno085_serial_imu]: IMUQ RAW w=0.033630 x=-0.041626 y=-0.994141 z=0.093811 | CORR w=0.673530 x=-0.090114 y=-0.042554 z=-0.732398
+[ERROR] [1770564900.606055524] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.641089398] [bno085_serial_imu]: IMUQ RAW w=0.033630 x=-0.040771 y=-0.994202 z=0.093506 | CORR w=0.674178 x=-0.089899 y=-0.042339 z=-0.731836
+[ERROR] [1770564900.647039565] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.677424361] [bno085_serial_imu]: IMUQ RAW w=0.033691 x=-0.040588 y=-0.994141 z=0.094116 | CORR w=0.674264 x=-0.090373 y=-0.042727 z=-0.731664
+[ERROR] [1770564900.687179768] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.718384889] [bno085_serial_imu]: IMUQ RAW w=0.034363 x=-0.041504 y=-0.993958 z=0.095703 | CORR w=0.673487 x=-0.091971 y=-0.043374 z=-0.732182
+[ERROR] [1770564900.726842713] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.759282061] [bno085_serial_imu]: IMUQ RAW w=0.034363 x=-0.042908 y=-0.993774 z=0.097046 | CORR w=0.672364 x=-0.092920 y=-0.044324 z=-0.733045
+[ERROR] [1770564900.766217805] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.797571687] [bno085_serial_imu]: IMUQ RAW w=0.033325 x=-0.044556 y=-0.993713 z=0.097351 | CORR w=0.671155 x=-0.092402 y=-0.045273 z=-0.734167
+[ERROR] [1770564900.807217624] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.837727828] [bno085_serial_imu]: IMUQ RAW w=0.031860 x=-0.045715 y=-0.993774 z=0.096741 | CORR w=0.670379 x=-0.090935 y=-0.045878 z=-0.735030
+[ERROR] [1770564900.847132787] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.880518297] [bno085_serial_imu]: IMUQ RAW w=0.030884 x=-0.045593 y=-0.993896 z=0.095520 | CORR w=0.670551 x=-0.089381 y=-0.045705 z=-0.735030
+[ERROR] [1770564900.886295039] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.916600146] [bno085_serial_imu]: IMUQ RAW w=0.030640 x=-0.044373 y=-0.994019 z=0.095154 | CORR w=0.671501 x=-0.088950 y=-0.045618 z=-0.734254
+[ERROR] [1770564900.928980223] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564900.958934442] [bno085_serial_imu]: IMUQ RAW w=0.030334 x=-0.043030 y=-0.993958 z=0.096008 | CORR w=0.672408 x=-0.089337 y=-0.046439 z=-0.733261
+[ERROR] [1770564900.966544419] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.000173197] [bno085_serial_imu]: IMUQ RAW w=0.030151 x=-0.042297 y=-0.993958 z=0.096741 | CORR w=0.672926 x=-0.089726 y=-0.047086 z=-0.732743
+[ERROR] [1770564901.013619730] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.037215916] [bno085_serial_imu]: IMUQ RAW w=0.030090 x=-0.042175 y=-0.993958 z=0.096741 | CORR w=0.673012 x=-0.089683 y=-0.047129 z=-0.732657
+[ERROR] [1770564901.047009540] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.077170914] [bno085_serial_imu]: IMUQ RAW w=0.029907 x=-0.042847 y=-0.993958 z=0.096436 | CORR w=0.672537 x=-0.089338 y=-0.047043 z=-0.733132
+[ERROR] [1770564901.087055022] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.117704692] [bno085_serial_imu]: IMUQ RAW w=0.030212 x=-0.043945 y=-0.993896 z=0.096802 | CORR w=0.671717 x=-0.089812 y=-0.047086 z=-0.733864
+[ERROR] [1770564901.126892156] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.158256610] [bno085_serial_imu]: IMUQ RAW w=0.030762 x=-0.044922 y=-0.993713 z=0.097717 | CORR w=0.670897 x=-0.090848 y=-0.047344 z=-0.734426
+[ERROR] [1770564901.167944287] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.198269161] [bno085_serial_imu]: IMUQ RAW w=0.030762 x=-0.045776 y=-0.993652 z=0.098083 | CORR w=0.670250 x=-0.091107 y=-0.047603 z=-0.734987
+[ERROR] [1770564901.206983060] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.240379348] [bno085_serial_imu]: IMUQ RAW w=0.030640 x=-0.046204 y=-0.993652 z=0.097717 | CORR w=0.669947 x=-0.090762 y=-0.047431 z=-0.735289
+[ERROR] [1770564901.249165880] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.276585317] [bno085_serial_imu]: IMUQ RAW w=0.030579 x=-0.045715 y=-0.993774 z=0.096863 | CORR w=0.670379 x=-0.090115 y=-0.046870 z=-0.735030
+[ERROR] [1770564901.287749847] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.321276831] [bno085_serial_imu]: IMUQ RAW w=0.030396 x=-0.044434 y=-0.993896 z=0.096313 | CORR w=0.671371 x=-0.089597 y=-0.046610 z=-0.734210
+[ERROR] [1770564901.325778464] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.360647930] [bno085_serial_imu]: IMUQ RAW w=0.030457 x=-0.042908 y=-0.994019 z=0.095886 | CORR w=0.672537 x=-0.089338 y=-0.046265 z=-0.733218
+[ERROR] [1770564901.366699980] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.396611301] [bno085_serial_imu]: IMUQ RAW w=0.030701 x=-0.041687 y=-0.994019 z=0.095886 | CORR w=0.673400 x=-0.089511 y=-0.046093 z=-0.732355
+[ERROR] [1770564901.408156081] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.438461924] [bno085_serial_imu]: IMUQ RAW w=0.031067 x=-0.041138 y=-0.994080 z=0.095947 | CORR w=0.673832 x=-0.089812 y=-0.045877 z=-0.732010
+[ERROR] [1770564901.446917540] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.480034318] [bno085_serial_imu]: IMUQ RAW w=0.031311 x=-0.041626 y=-0.994019 z=0.095886 | CORR w=0.673444 x=-0.089942 y=-0.045661 z=-0.732312
+[ERROR] [1770564901.486496719] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.518915150] [bno085_serial_imu]: IMUQ RAW w=0.030884 x=-0.042908 y=-0.994019 z=0.095764 | CORR w=0.672537 x=-0.089554 y=-0.045877 z=-0.733218
+[ERROR] [1770564901.526426044] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.557964439] [bno085_serial_imu]: IMUQ RAW w=0.030334 x=-0.044250 y=-0.993958 z=0.095764 | CORR w=0.671545 x=-0.089165 y=-0.046266 z=-0.734124
+[ERROR] [1770564901.567033352] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.597652077] [bno085_serial_imu]: IMUQ RAW w=0.030029 x=-0.045166 y=-0.993958 z=0.095581 | CORR w=0.670897 x=-0.088820 y=-0.046352 z=-0.734772
+[ERROR] [1770564901.607222414] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.637410804] [bno085_serial_imu]: IMUQ RAW w=0.029785 x=-0.045105 y=-0.993958 z=0.095520 | CORR w=0.670940 x=-0.088604 y=-0.046482 z=-0.734728
+[ERROR] [1770564901.647104352] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.677839566] [bno085_serial_imu]: IMUQ RAW w=0.029541 x=-0.044128 y=-0.994019 z=0.095642 | CORR w=0.671674 x=-0.088518 y=-0.046740 z=-0.734081
+[ERROR] [1770564901.687123848] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.717823878] [bno085_serial_imu]: IMUQ RAW w=0.029602 x=-0.042664 y=-0.994019 z=0.096191 | CORR w=0.672710 x=-0.088949 y=-0.047086 z=-0.733046
+[ERROR] [1770564901.727102722] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.759111157] [bno085_serial_imu]: IMUQ RAW w=0.030029 x=-0.041504 y=-0.993958 z=0.096924 | CORR w=0.673487 x=-0.089769 y=-0.047302 z=-0.732182
+[ERROR] [1770564901.766603875] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.800503903] [bno085_serial_imu]: IMUQ RAW w=0.030457 x=-0.040955 y=-0.993958 z=0.097229 | CORR w=0.673875 x=-0.090288 y=-0.047215 z=-0.731794
+[ERROR] [1770564901.806185178] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.840453852] [bno085_serial_imu]: IMUQ RAW w=0.030701 x=-0.041016 y=-0.993958 z=0.096863 | CORR w=0.673832 x=-0.090201 y=-0.046784 z=-0.731837
+[ERROR] [1770564901.846536824] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.876735586] [bno085_serial_imu]: IMUQ RAW w=0.030762 x=-0.041565 y=-0.994080 z=0.095825 | CORR w=0.673530 x=-0.089511 y=-0.046006 z=-0.732312
+[ERROR] [1770564901.887766657] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.919781325] [bno085_serial_imu]: IMUQ RAW w=0.031006 x=-0.042114 y=-0.994019 z=0.095581 | CORR w=0.673098 x=-0.089511 y=-0.045661 z=-0.732657
+[ERROR] [1770564901.926810033] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.959283322] [bno085_serial_imu]: IMUQ RAW w=0.031311 x=-0.042603 y=-0.993958 z=0.095886 | CORR w=0.672710 x=-0.089942 y=-0.045661 z=-0.732959
+[ERROR] [1770564901.966649516] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564901.996826843] [bno085_serial_imu]: IMUQ RAW w=0.031433 x=-0.042969 y=-0.993896 z=0.096680 | CORR w=0.672407 x=-0.090590 y=-0.046137 z=-0.733174
+[ERROR] [1770564902.007302711] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564902.039870895] [bno085_serial_imu]: IMUQ RAW w=0.031433 x=-0.043152 y=-0.993896 z=0.096863 | CORR w=0.672278 x=-0.090719 y=-0.046266 z=-0.733304
+[ERROR] [1770564902.047220096] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564902.079191086] [bno085_serial_imu]: IMUQ RAW w=0.034790 x=-0.043152 y=-0.993835 z=0.095886 | CORR w=0.672234 x=-0.092402 y=-0.043201 z=-0.733261
+[ERROR] [1770564902.087848230] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564902.120415047] [bno085_serial_imu]: IMUQ RAW w=0.037415 x=-0.043396 y=-0.993835 z=0.095032 | CORR w=0.672062 x=-0.093654 y=-0.040741 z=-0.733433
+[ERROR] [1770564902.126259145] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564902.165754260] [bno085_serial_imu]: IMUQ RAW w=0.038818 x=-0.043823 y=-0.993774 z=0.094604 | CORR w=0.671717 x=-0.094344 y=-0.039447 z=-0.733692
+[ERROR] [1770564902.169112959] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564902.198883145] [bno085_serial_imu]: IMUQ RAW w=0.038879 x=-0.043823 y=-0.993835 z=0.093872 | CORR w=0.671760 x=-0.093869 y=-0.038886 z=-0.733735
+[ERROR] [1770564902.206448931] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564902.237159631] [bno085_serial_imu]: IMUQ RAW w=0.039062 x=-0.043335 y=-0.993958 z=0.092834 | CORR w=0.672192 x=-0.093265 y=-0.038023 z=-0.733477
+[ERROR] [1770564902.247581593] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564902.278708817] [bno085_serial_imu]: IMUQ RAW w=0.039124 x=-0.042542 y=-0.994080 z=0.091858 | CORR w=0.672839 x=-0.092618 y=-0.037289 z=-0.733002
+[ERROR] [1770564902.287119392] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564902.318145990] [bno085_serial_imu]: IMUQ RAW w=0.039062 x=-0.041992 y=-0.994141 z=0.091492 | CORR w=0.673271 x=-0.092316 y=-0.037074 z=-0.732657
+[ERROR] [1770564902.330556849] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564902.358882990] [bno085_serial_imu]: IMUQ RAW w=0.039551 x=-0.041809 y=-0.994080 z=0.092041 | CORR w=0.673357 x=-0.093050 y=-0.037116 z=-0.732484
+[ERROR] [1770564902.366758143] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564902.400079111] [bno085_serial_imu]: IMUQ RAW w=0.040527 x=-0.042297 y=-0.993835 z=0.094055 | CORR w=0.672839 x=-0.095164 y=-0.037850 z=-0.732656
+[ERROR] [1770564902.406637493] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564902.440758420] [bno085_serial_imu]: IMUQ RAW w=0.040222 x=-0.042725 y=-0.993774 z=0.094971 | CORR w=0.672493 x=-0.095596 y=-0.038713 z=-0.732915
+[ERROR] [1770564902.447492435] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
+[INFO] [1770564902.480567556] [bno085_serial_imu]: IMUQ RAW w=0.039368 x=-0.043640 y=-0.993774 z=0.094604 | CORR w=0.671846 x=-0.094733 y=-0.039058 z=-0.733562
+[ERROR] [1770564902.487406060] [bno085_serial_imu]: Serial poll error: 'SerialImuNode' object has no attribute 'publish_accel_marker'
